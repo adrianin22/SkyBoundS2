@@ -113,7 +113,6 @@ mods/configurable-3.5.3+1.21.1-neoforge.jar	159048	694e68c671dacf418c8ed7ab543f6
 mods/connectivity-1.21.1-7.7.jar	115891	b4900c9a46123e2c7d6bfd653abbced92aab560b	https://edge.forgecdn.net/files/9008/904/connectivity-1.21.1-7.7.jar
 mods/connector-2.0.0-beta.17+1.21.1-full.jar	4573244	ba08b534af7982d0bd25a25b45cb654c09ffec8f	https://edge.forgecdn.net/files/8654/89/connector-2.0.0-beta.17%2b1.21.1-full.jar
 mods/constraintfix-1.6.0.jar	21792	bd11d7e89ce5923e0fbf0d378152663d1e32ebe1	https://cdn.modrinth.com/data/DiyKT6tb/versions/C7d6T0sq/constraintfix-1.6.0.jar
-mods/contraption-lights-neoforge-1.21.1-1.6.0.jar	1004275	a35021d7aeca1fb241a78ec562a6fdaf09630d54	https://cdn.modrinth.com/data/gUdYw8o3/versions/8vismdWF/contraption-lights-neoforge-1.21.1-1.6.0.jar
 mods/coolrain-1.21.1-NeoForge-1.0.2.jar	4151295	2f41f15cb7b6c46aeeae95c29c1f3a9c1d53f327	https://cdn.modrinth.com/data/IgftU6Mn/versions/SwSSfJQQ/coolrain-1.21.1-NeoForge-1.0.2.jar
 mods/copycats-3.0.11+mc.1.21.1-neoforge.jar	1805121	020a921b43794bb2172d48a5e6ec4a4f56a681b9	https://cdn.modrinth.com/data/UT2M39wf/versions/zLlVJXf0/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar
 mods/copycats-plus-additions-1.5.1-neo.jar	142198	72e83134ba7d87752f16fa864c62a97a6921dd86	https://edge.forgecdn.net/files/9511/957/copycats-plus-additions-1.5.1-neo.jar
@@ -150,7 +149,6 @@ mods/create_ez_stock_ticker-1.0.4.jar	715885	ca229080faeba4430a75d3fe2fd327af83d
 mods/create_hammer_bid-1.2.0+mc1.21.1.jar	1001114	87dc9f888ae046d77afdc7e4d23561bf71811cb8	https://cdn.modrinth.com/data/J2rOoKtu/versions/LLJEy1QO/create_hammer_bid-1.2.0%2Bmc1.21.1.jar
 mods/create_hypertube-0.6.1-NEOFORGE.jar	551681	c62fb925810ab0b59488d0c43d35fc7301ffc51e	https://cdn.modrinth.com/data/ATDdrG1y/versions/j9cqY9tG/create_hypertube-0.6.1-NEOFORGE.jar
 mods/create_jetpack_curios-1.2.0-neoforge-1.21.1.jar	421892	5146fc22a9385de8103b5ca0151f80dcd0f03978	https://cdn.modrinth.com/data/BBhCMftF/versions/JEmLrfe6/create_jetpack_curios-1.2.0-neoforge-1.21.1.jar
-mods/create_lighting-1.21.1-1.1.0.jar	702831	4050defe02d88de09858bc8d75475ecf1739d7aa	https://edge.forgecdn.net/files/9730/433/create_lighting-1.21.1-1.1.0.jar
 mods/create_marketplace-0.5.2.jar	980999	b07bf3d03559e7b925a2dfba3d43d674d359df4c	https://cdn.modrinth.com/data/O7RTXyyq/versions/7HQSeSmx/create_marketplace-0.5.2.jar
 mods/create_mobile_packages-1.21.1-0.7.8.jar	623172	1e5238c8764bcfc3c0af29c3ff5b4533a18364c7	https://cdn.modrinth.com/data/1vXRfEHZ/versions/xSPt2JXH/create_mobile_packages-1.21.1-0.7.8.jar
 mods/create_oxidized-0.1.3.jar	121297	fe93a9575174b4993cf3fb5f2aed4dd4431096ee	https://cdn.modrinth.com/data/X9kjRZeX/versions/z8PFRVBs/create_oxidized-0.1.3.jar
@@ -187,7 +185,7 @@ mods/createicecream-neoforge-1.21.1-1.1.0.jar	205901	a07548394b1d9245d46701fb207
 mods/createlanterns-alpha-20.51.jar	4695502	107480a7f3eb4783d4bcf94e4f5223d6c9568cf1	https://edge.forgecdn.net/files/9628/21/createlanterns-alpha-20.51.jar
 mods/createlightworks-neoforge-1.21.1-1.0.1.jar	463532	e5fb6646dd4ed2293414017bba0f2d128f5c2300	https://edge.forgecdn.net/files/9556/713/createlightworks-neoforge-1.21.1-1.0.1.jar
 mods/createmechanisms-3.2.1.jar	190616	489da9486a99ba46d5eb503aac619464bae25523	https://edge.forgecdn.net/files/9061/250/createmechanisms-3.2.1.jar
-mods/createoxidized-neoforge-1.21.1-1.0.0.jar	819014	bfe8d72417ac2269f328c19e000993b8768069c7	https://edge.forgecdn.net/files/9682/933/createoxidized-neoforge-1.21.1-1.0.0.jar
+mods/createoxidized-neoforge-1.21.1-1.0.0.jar	819014	bfe8d72417ac2269f328c19e000993b8768069c7	https://cdn.modrinth.com/data/UPyGFGkG/versions/DwIGzdFq/createoxidized-neoforge-1.21.1-1.0.0.jar
 mods/createprism-1.2.4.jar	1321641	1aed1bfce9adb7166c9267cc3e946314e57a92a2	https://edge.forgecdn.net/files/9071/506/createprism-1.2.4.jar
 mods/createpropulsion-1.1.5.jar	1707765	928e9428ee92d07426c296b04a7fffb1e737e290	https://cdn.modrinth.com/data/ApkoHNO9/versions/H13U56dc/createpropulsion-1.1.5.jar
 mods/createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar	4680276	bf0ff70b421fb6fdb899f21e8e2899bbc9bd5e33	https://cdn.modrinth.com/data/Dq3STxps/versions/rlsRwxq3/createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar
@@ -265,7 +263,6 @@ mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar	1015871	3b9253fcfaa11586ce5
 mods/kubejs-create-neoforge-2101.3.1-build.18.jar	38629	f54d9ff53909771d27e4d9d135c3707cd5d5f855	https://cdn.modrinth.com/data/T38eAZQC/versions/1qmcLagN/kubejs-create-neoforge-2101.3.1-build.18.jar
 mods/kubejs-neoforge-2101.7.2-build.381.jar	2295092	c795402c73988ed0c03ce61767f9606aa1d606d8	https://edge.forgecdn.net/files/9396/59/kubejs-neoforge-2101.7.2-build.381.jar
 mods/kubejsable-1.1.0.jar	92585	389ce9c541ace0130aa9f62044784f09c5335e7d	https://cdn.modrinth.com/data/aH1sOU2k/versions/jxjUAAAq/kubejsable-1.1.0.jar
-mods/lambdynamiclights-4.8.11+1.21.1.jar	2023375	7b5afc75a094b4e8a7118f9856eec959b10f2422	https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11%2B1.21.1.jar
 mods/ldlib2-neoforge-1.21.1-2.2.46.a-all.jar	8019175	29c1702f4e63096207aaff2481d8f4ae188c34a0	https://cdn.modrinth.com/data/B1CBVXHX/versions/Zrj8M2XK/ldlib2-neoforge-1.21.1-2.2.46.a-all.jar
 mods/leaky-1.21-3.8.jar	40514	6585c141043a3420fce97da841179fe8faeed53d	https://edge.forgecdn.net/files/9408/843/leaky-1.21-3.8.jar
 mods/legendary_monsters-2.2.4 MC 1.21.1.jar	44757511	85778d7f4b7c1546279be9374be3b71b47e2c47d	https://cdn.modrinth.com/data/9d9Bkqva/versions/zkH9rSlF/legendary_monsters-2.2.4%20MC%201.21.1.jar
@@ -282,7 +279,6 @@ mods/malahit-monitors-2.7.jar	128909	881e96653e2300fc4e8b074dbb8d001d974de306	ht
 mods/mcw-bridges-3.1.2-mc1.21.1neoforge.jar	661387	71ece28129789a2123cf07e79938f488d8675bb2	https://cdn.modrinth.com/data/GURcjz8O/versions/aQ7rY7ng/mcw-bridges-3.1.2-mc1.21.1neoforge.jar
 mods/mcw-doors-1.1.5-mc1.21.1neoforge.jar	1190404	c127904f23db1a641dd9e065ec51c5c177cb4cd7	https://cdn.modrinth.com/data/kNxa8z3e/versions/u7BRX44F/mcw-doors-1.1.5-mc1.21.1neoforge.jar
 mods/mcw-furniture-3.4.1-mc1.21.1neoforge.jar	2080436	3dccc819f14bcc60b3683edd82ca8c5e64964229	https://cdn.modrinth.com/data/dtWC90iB/versions/Z5V3Ps7S/mcw-furniture-3.4.1-mc1.21.1neoforge.jar
-mods/mcw-lights-1.1.5-mc1.21.1neoforge.jar	525744	13c1107caf26b2c60d8626b3658b26cc7f634b38	https://cdn.modrinth.com/data/w4an97C2/versions/5U2kQZIL/mcw-lights-1.1.5-mc1.21.1neoforge.jar
 mods/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar	673871	b5580c3fc521ed8bf4db3e407bd590efc317f74d	https://cdn.modrinth.com/data/GmwLse2I/versions/jVdb0r4W/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar
 mods/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar	777742	4bb7e1d28eef19f87438881b0f582a15297b95ae	https://cdn.modrinth.com/data/VRLhWB91/versions/tlymsxUG/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar
 mods/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar	529082	1ee43d693c821efc955a74e551f94372af90a140	https://cdn.modrinth.com/data/iP3wH1ha/versions/4t8L0dGP/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar
