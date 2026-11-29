@@ -1,0 +1,14 @@
+Removed:
+- Create Lighting, LambDynamicLights and Contraption Lights (client, FPS).
+
+Better FPS:
+- Photon dynamic lights, shadows and volumetrics off by default.
+- Lighter waterfall particles and cheaper ship shading.
+
+Fixes:
+- Star Archive unlock sound no longer plays for nearby players, and plays once when several stars unlock together.
+- Contract stars in the Star Archive now count your completed contracts.
+
+Changes:
+- New "Unlock sound: ON/OFF" button in the Star Archive, next to "Pinned HUD".
+- Weighted Copycats are cheaper: the first tier takes 4 iron ingots and a copycat panel (gives 4), each next tier takes 2 of the previous one plus one material.
