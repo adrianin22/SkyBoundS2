@@ -1576,3 +1576,9 @@ mods/skyboundcontracts-1.0.0.jar
 mods/skyboundextras-1.13.0.jar
 mods/skyboundpets-0.1.7.jar
 mods/trimmed-neo-1.21-3.0.0.jar
+mods/contraption-lights-neoforge-1.21.1-1.6.0.jar
+mods/create_lighting-1.21.1-1.1.0.jar
+mods/lambdynamiclights-4.8.11+1.21.1.jar
+mods/skyboundcontracts-1.1.0.jar
+mods/skyboundextras-1.15.0.jar
+mods/skyboundpets-0.1.8.jar
