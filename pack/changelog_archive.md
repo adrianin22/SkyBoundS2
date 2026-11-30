@@ -1,3 +1,36 @@
+# Skybound SMP Season 2, v2.76
+
+Removed:
+- Kerria (client), it caused log spam and a world map crash.
+
+Better FPS:
+- Clouds are thinner and far clouds are off by default.
+- Potato mode now also turns off the sky clouds.
+
+Fixes:
+- Fixed the minimap flickering.
+- Star Archive rewards now show the € symbol.
+- Fleet Beam is now visible from far away.
+
+
+# Skybound SMP Season 2, v2.75
+
+Removed:
+- Create Lighting, LambDynamicLights and Contraption Lights (client, FPS).
+
+Better FPS:
+- Photon dynamic lights, shadows and volumetrics off by default.
+- Lighter waterfall particles and cheaper ship shading.
+
+Fixes:
+- Star Archive unlock sound no longer plays for nearby players, and plays once when several stars unlock together.
+- Contract stars in the Star Archive now count your completed contracts.
+
+Changes:
+- New "Unlock sound: ON/OFF" button in the Star Archive, next to "Pinned HUD".
+- Weighted Copycats are cheaper: the first tier takes 4 iron ingots and a copycat panel (gives 4), each next tier takes 2 of the previous one plus one material.
+
+
 # Skybound SMP Season 2, v2.74
 
 Removed:
@@ -286,17 +319,6 @@ Fixes:
 - Sounds that stopped playing or disappeared after a while (Doppler).
 - Chat translate: pressing the up arrow in chat no longer selects the translate button, and messages from other players are now actually translated.
 - A LittleTiles crash on the client.
-
-
-# Skybound SMP Season 2, v2.57
-
-Changes:
-- Chromeware: every cyberware, implant, syringe, immunosuppressant and the surgery chair now need a Create production chain. New components: Neural Chip, Synaptic Processor and Military Neural Core, each made by sequenced assembly. Higher tier implants need higher tier chips. Check JEI for the new recipes.
-
-Fixes:
-- Voltworks and Power Grid solar panels had the same recipe, the Voltworks one now starts with rose quartz.
-- LittleTiles and CreativeCore missing or duplicated for some players. The updater now removes extra copies of pack mods (for example newer versions added by a launcher mod update) and restores the right ones.
-- NeoForge version now really changes to 21.1.259, also for instances that ended up on a newer NeoForge. When the updater changes it, the launch stops with a message: close Prism Launcher completely, open it again and press Play.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
