@@ -1,0 +1,11 @@
+Removed:
+- Kerria (client), it caused log spam and a world map crash.
+
+Better FPS:
+- Clouds are thinner and far clouds are off by default.
+- Potato mode now also turns off the sky clouds.
+
+Fixes:
+- Fixed the minimap flickering.
+- Star Archive rewards now show the € symbol.
+- Fleet Beam is now visible from far away.
