@@ -1,3 +1,18 @@
+# Skybound SMP Season 2, v2.76
+
+Removed:
+- Kerria (client), it caused log spam and a world map crash.
+
+Better FPS:
+- Clouds are thinner and far clouds are off by default.
+- Potato mode now also turns off the sky clouds.
+
+Fixes:
+- Fixed the minimap flickering.
+- Star Archive rewards now show the € symbol.
+- Fleet Beam is now visible from far away.
+
+
 # Skybound SMP Season 2, v2.75
 
 Removed:
@@ -292,18 +307,6 @@ Fixes:
 Changes:
 - Most mods updated, including Gadgets and Gizmos 2.0.0 and Industrial Hellscape 1.3 with new blocks.
 - Balance: AeroEngine jets, kerosene and hydrogen thrusters, Water Thrusters and tier 3 and 4 Gadgets and Gizmos propulsion upgrades are weaker, Ion Thrusters use more power and lose their multiblock thrust bonus. Existing ships may need more engines to fly.
-
-
-# Skybound SMP Season 2, v2.58
-
-Changes:
-- Blood effects from Hemodynamics are turned off (no blood from damage, no footprints, no blood rendering).
-- Hollowgear boss: new visual effects for its attacks, warnings and death.
-
-Fixes:
-- Sounds that stopped playing or disappeared after a while (Doppler).
-- Chat translate: pressing the up arrow in chat no longer selects the translate button, and messages from other players are now actually translated.
-- A LittleTiles crash on the client.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
