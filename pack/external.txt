@@ -28,7 +28,6 @@ mods/Ixeris-4.6.11+1.21.1-neoforge.jar	698847	65310db04906c2a2c83bd9d0a1965fd3f5
 mods/Jade-1.21.1-NeoForge-15.10.6.jar	726853	88ee316e68900080b017f60c12162e2731924cf8	https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar
 mods/JadeAddons-1.21.1-NeoForge-6.1.2.jar	82315	479b327078f8f0091e2413675d1236c931f68cf4	https://cdn.modrinth.com/data/xuDOzCLy/versions/O3F6Dkle/JadeAddons-1.21.1-NeoForge-6.1.2.jar
 mods/Jadens-Nether-Expansion-2.4.1.jar	21052417	ccbf6bce83cb9c73c3160a5395fb898132205117	https://cdn.modrinth.com/data/v3UlehfS/versions/NactTrv2/Jadens-Nether-Expansion-2.4.1.jar
-mods/Kerria-1.4.0+1.21.1-neoforge.jar	185709	8ce409ce2f2ad5b4bfff4e3ed4e79d6f78495065	https://cdn.modrinth.com/data/f0ruQTF7/versions/POBg9RhE/Kerria-1.4.0%2B1.21.1-neoforge.jar
 mods/LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar	55937	1d8eec39ed44414af14d14c0dfb5abd097e77491	https://cdn.modrinth.com/data/AVq17PqV/versions/kAbmpvF3/LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar
 mods/Lift-n-Load-1.21.1-1.0c.jar	261308	60ad240e61882701b611f762651bccd58a3dd232	https://cdn.modrinth.com/data/aJR8vXL6/versions/G7N1k717/Lift-n-Load-1.21.1-1.0c.jar
 mods/LivingWind-NeoForge-1.21.1-v1.4.1.jar	20382463	47b0d17a2c15c68b891559702f5622c0d92de745	https://edge.forgecdn.net/files/9734/233/LivingWind-NeoForge-1.21.1-v1.4.1.jar
@@ -36,7 +35,6 @@ mods/MoogsEndStructures-universal-1.21-2.1.1.jar	2285901	ef5f57f0e5d06a2f8bec5c0
 mods/MoogsStructureLib-neoforge-1.21.1-3.4.2.jar	1094979	c379b8d5dc1a4b1e8987da1052d6b4de81354d72	https://cdn.modrinth.com/data/1oUDhxuy/versions/wcg4mE4e/MoogsStructureLib-neoforge-1.21.1-3.4.2.jar
 mods/MossyLib-2.0.0+1.21.1+neoforge.jar	226215	3e62bb5979518de7e5effff0f7dd5356e3d5065e	https://cdn.modrinth.com/data/ffLDUGbm/versions/nK9D38gY/MossyLib-2.0.0%2B1.21.1%2Bneoforge.jar
 mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar	73938	6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc	https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar
-mods/Necronomicon-NeoForge-1.6.0+1.21.jar	29865	4d81055810e07a94b68d16ab20ec298ad0d597a0	https://cdn.modrinth.com/data/P1Kv5EAO/versions/4iO8Tbfj/Necronomicon-NeoForge-1.6.0%2B1.21.jar
 mods/OctoLib-NEOFORGE-0.6.3.2+1.21.jar	545732	8d6fb9f6702dbba1e6143ac36c571f54c981b005	https://cdn.modrinth.com/data/RH2KUdKJ/versions/bhZqwctG/OctoLib-NEOFORGE-0.6.3.2%2B1.21.jar
 mods/OverflowingBars-v21.1.1-1.21.1-NeoForge.jar	78482	a9dea4b9ef893fc955512ff2dee75c9c82e09a52	https://cdn.modrinth.com/data/XD7XOrAF/versions/PYRrjTaY/OverflowingBars-v21.1.1-1.21.1-NeoForge.jar
 mods/PartiCull-neoforge-1.21.1-v2.2.jar	144417	ad0b537a724e6b7660b8ceed30ad0aaa292cc22a	https://cdn.modrinth.com/data/lXsuozds/versions/tFZ8CpaR/PartiCull-neoforge-1.21.1-v2.2.jar
@@ -279,6 +277,7 @@ mods/malahit-monitors-2.7.jar	128909	881e96653e2300fc4e8b074dbb8d001d974de306	ht
 mods/mcw-bridges-3.1.2-mc1.21.1neoforge.jar	661387	71ece28129789a2123cf07e79938f488d8675bb2	https://cdn.modrinth.com/data/GURcjz8O/versions/aQ7rY7ng/mcw-bridges-3.1.2-mc1.21.1neoforge.jar
 mods/mcw-doors-1.1.5-mc1.21.1neoforge.jar	1190404	c127904f23db1a641dd9e065ec51c5c177cb4cd7	https://cdn.modrinth.com/data/kNxa8z3e/versions/u7BRX44F/mcw-doors-1.1.5-mc1.21.1neoforge.jar
 mods/mcw-furniture-3.4.1-mc1.21.1neoforge.jar	2080436	3dccc819f14bcc60b3683edd82ca8c5e64964229	https://cdn.modrinth.com/data/dtWC90iB/versions/Z5V3Ps7S/mcw-furniture-3.4.1-mc1.21.1neoforge.jar
+mods/mcw-lights-1.1.5-mc1.21.1neoforge.jar	525744	13c1107caf26b2c60d8626b3658b26cc7f634b38	https://cdn.modrinth.com/data/w4an97C2/versions/5U2kQZIL/mcw-lights-1.1.5-mc1.21.1neoforge.jar
 mods/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar	673871	b5580c3fc521ed8bf4db3e407bd590efc317f74d	https://cdn.modrinth.com/data/GmwLse2I/versions/jVdb0r4W/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar
 mods/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar	777742	4bb7e1d28eef19f87438881b0f582a15297b95ae	https://cdn.modrinth.com/data/VRLhWB91/versions/tlymsxUG/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar
 mods/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar	529082	1ee43d693c821efc955a74e551f94372af90a140	https://cdn.modrinth.com/data/iP3wH1ha/versions/4t8L0dGP/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar
@@ -296,7 +295,6 @@ mods/moreculling-neoforge-1.21.1-1.0.11.jar	337255	ea5ea2c826af8d8d4682d6cd867ac
 mods/moretraffic-0.2.7-beta.jar	756180	3735bf769d370d9f8b0fcc540ada1eaaf9b0ac37	https://cdn.modrinth.com/data/ehd4WTU1/versions/Q7LwNzmY/moretraffic-0.2.7-beta.jar
 mods/morewheels-1.0.1+mc1.21.1.jar	562474	0e072e2bfeb4c355e7848073ebc23d9edf8ad742	https://edge.forgecdn.net/files/8618/118/morewheels-1.0.1%2bmc1.21.1.jar
 mods/mru-1.0.41+1.21.1-neoforge.jar	151764	c06ebac32fb438a1efc705a9d367c425cc86fa18	https://cdn.modrinth.com/data/SNVQ2c0g/versions/Kpai1paZ/mru-1.0.41%2B1.21.1-neoforge.jar
-mods/nerb-neoforge-0.6.2+1.21.1.jar	49982	6996908a02219a3d189606eae369060f39d3deda	https://cdn.modrinth.com/data/bQh7xzFq/versions/JxnUIrYz/nerb-neoforge-0.6.2%2B1.21.1.jar
 mods/neruina-3.3.5+1.21.1-neoforge.jar	852856	f8556c45619b21b95741f340b0eaea48f26b4a6b	https://cdn.modrinth.com/data/1s5x833P/versions/zGwTcpmb/neruina-3.3.5%2B1.21.1-neoforge.jar
 mods/netprodis-2.0.0+1.21.jar	24425	b15cc021804ca7407bbf5c9821ecf0f10e80e694	https://cdn.modrinth.com/data/XFlUmiDF/versions/lfDECel8/netprodis-2.0.0%2B1.21.jar
 mods/nodupefix-2.0.0.jar	6181	6d6ba50c0d64b550ecf4e2efe0fc8e9bae54b029	https://cdn.modrinth.com/data/YAINbE5q/versions/vtFEjzCw/nodupefix-2.0.0.jar
