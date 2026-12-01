@@ -1,0 +1,2 @@
+Fixes:
+- Fixed the world rendering completely black for some players, only the HUD was visible.
