@@ -1,3 +1,20 @@
+# Skybound SMP Season 2, v2.77
+
+Removed:
+- Chunky and ChunkyBorder (client), they did nothing when playing on the server.
+- WWPG. PG and CEE devices need couplers again.
+
+Better FPS:
+- Much lower RAM usage: about a third fewer block states are loaded into memory.
+- Higher FPS while flying and around big builds.
+- Ships out of view are no longer rendered.
+- For the best performance, turn on Potato mode.
+
+Changes:
+- Let It Walk, Walker Pistons and Weighted Copycats can now be used in dimension build plots.
+- Let It Walk and Walker Pistons show again in the creative tabs.
+
+
 # Skybound SMP Season 2, v2.76
 
 Removed:
@@ -307,18 +324,6 @@ Fixes:
 Changes:
 - Most mods updated, including Gadgets and Gizmos 2.0.0 and Industrial Hellscape 1.3 with new blocks.
 - Balance: AeroEngine jets, kerosene and hydrogen thrusters, Water Thrusters and tier 3 and 4 Gadgets and Gizmos propulsion upgrades are weaker, Ion Thrusters use more power and lose their multiblock thrust bonus. Existing ships may need more engines to fly.
-
-
-# Skybound SMP Season 2, v2.58
-
-Changes:
-- Blood effects from Hemodynamics are turned off (no blood from damage, no footprints, no blood rendering).
-- Hollowgear boss: new visual effects for its attacks, warnings and death.
-
-Fixes:
-- Sounds that stopped playing or disappeared after a while (Doppler).
-- Chat translate: pressing the up arrow in chat no longer selects the translate button, and messages from other players are now actually translated.
-- A LittleTiles crash on the client.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
