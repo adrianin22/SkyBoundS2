@@ -1,3 +1,9 @@
+# Skybound SMP Season 2, v2.78
+
+Fixes:
+- Fixed the world rendering completely black for some players, only the HUD was visible.
+
+
 # Skybound SMP Season 2, v2.77
 
 Removed:
