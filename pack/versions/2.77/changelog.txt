@@ -1,0 +1,13 @@
+Removed:
+- Chunky and ChunkyBorder (client), they did nothing when playing on the server.
+- WWPG. PG and CEE devices need couplers again.
+
+Better FPS:
+- Much lower RAM usage: about a third fewer block states are loaded into memory.
+- Higher FPS while flying and around big builds.
+- Ships out of view are no longer rendered.
+- For the best performance, turn on Potato mode.
+
+Changes:
+- Let It Walk, Walker Pistons and Weighted Copycats can now be used in dimension build plots.
+- Let It Walk and Walker Pistons show again in the creative tabs.
