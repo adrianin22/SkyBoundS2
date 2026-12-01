@@ -1590,3 +1590,4 @@ mods/ChunkyBorder-1.2.18.jar
 mods/chromeware-1.3.0.jar
 mods/wwpg-0.2.11-dev.cee120.3.jar
 mods/.index/chunkyborder.pw.toml
+mods/omni-display-1.5beta21.jar
