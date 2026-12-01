@@ -1585,3 +1585,8 @@ mods/skyboundpets-0.1.8.jar
 mods/Kerria-1.4.0+1.21.1-neoforge.jar
 mods/sablewatch-1.3.0.jar
 mods/skyboundextras-1.15.1.jar
+mods/Chunky-NeoForge-1.4.23.jar
+mods/ChunkyBorder-1.2.18.jar
+mods/chromeware-1.3.0.jar
+mods/wwpg-0.2.11-dev.cee120.3.jar
+mods/.index/chunkyborder.pw.toml
