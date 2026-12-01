@@ -1,3 +1,20 @@
+# Skybound SMP Season 2, v2.77
+
+Removed:
+- Chunky and ChunkyBorder (client), they did nothing when playing on the server.
+- WWPG. PG and CEE devices need couplers again.
+
+Better FPS:
+- Much lower RAM usage: about a third fewer block states are loaded into memory.
+- Higher FPS while flying and around big builds.
+- Ships out of view are no longer rendered.
+- For the best performance, turn on Potato mode.
+
+Changes:
+- Let It Walk, Walker Pistons and Weighted Copycats can now be used in dimension build plots.
+- Let It Walk and Walker Pistons show again in the creative tabs.
+
+
 # Skybound SMP Season 2, v2.76
 
 Removed:
@@ -285,28 +302,6 @@ Fixes:
 
 Changes:
 - Recipes that needed Mekanism items were removed or reworked. Logic Mechanism, Processor and Guidance Mechanism no longer need control circuits.
-
-
-# Skybound SMP Season 2, v2.59
-
-Added:
-- Create: Construction Site, Create: Lightworks, Aero Fuel, Let It Walk, Let It Walk Remote Control and The Block of Sky.
-- Create: Integrated Farming is back.
-- Omni Speed Controller, a block that combines two large cogwheels with a rotation speed controller.
-
-Removed:
-- Gadgets and Gizmos no longer has the Gyro Redstone Bridge and the Virtual Orientation Source. Its blocks and items are gone from the world.
-
-Fixes:
-- Elevators and other Create contraptions no longer vanish at a distance.
-- Double name tag on players wearing a mantle.
-- Stack Upgrade Tier 1 can be crafted again.
-- Creative only items no longer show up in JEI.
-- Startup warning screens and the extra config buttons on the main menu are gone.
-
-Changes:
-- Most mods updated, including Gadgets and Gizmos 2.0.0 and Industrial Hellscape 1.3 with new blocks.
-- Balance: AeroEngine jets, kerosene and hydrogen thrusters, Water Thrusters and tier 3 and 4 Gadgets and Gizmos propulsion upgrades are weaker, Ion Thrusters use more power and lose their multiblock thrust bonus. Existing ships may need more engines to fly.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
