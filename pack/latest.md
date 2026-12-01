@@ -1,2 +1,2 @@
-Skybound SMP Season 2, v2.77
-Lower RAM usage, higher FPS, Chunky and WWPG removed, Let It Walk and Weighted Copycats allowed in dimension builds.
+Skybound SMP Season 2, v2.78
+Fixed a black screen for some players.
