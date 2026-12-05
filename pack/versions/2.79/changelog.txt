@@ -1,0 +1,23 @@
+Added:
+- Copycat Thin Pane, a very thin copycat pane that connects to other thin panes.
+- Create Waxed Up, Create Mechanical Drive and High Curve Rails.
+- Create Food sandwiches now stack to 64.
+
+Removed:
+- Lightspeed: about 450 MB less RAM, the game takes about 15 s longer to start.
+- Skyblocks (heavy sky rendering cost). Its blocks are gone from the world.
+- Fast Item Frames.
+
+Updated:
+- Create Propulsion 2.1: thrust is now shown in pN (ComputerCraft values change too), tilt adapters are deprecated, wings become copycat wings, new RCS thrusters.
+- Create Aeronautics, Create High Skies, Loconautics, Gadgets and Gizmos, Create Lanterns, Create Food, Kaleidoscope Cookery, Addictives, Analog Audio.
+- Let It Walk 1.0 with Walker Pistons and Walker Convoys.
+- Simple Voice Chat, Sound Physics Remastered, JEI, Schematic Checker, Create Sky, Quark, Sophisticated Backpacks, FancyMenu and about 40 more.
+
+Fixes:
+- Fewer stutters from the world map and from large particle bursts.
+- Smoother frames near many thrusters and while wearing goggles.
+- Clouds and other settings you changed are no longer reset by an update.
+
+Changes:
+- New installs and updates set the recommended RAM for your PC once per version.
