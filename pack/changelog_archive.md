@@ -1,3 +1,36 @@
+# Skybound SMP Season 2, v2.79
+
+Added:
+- Copycat Thin Pane, a very thin copycat pane that connects to other thin panes.
+- Create Waxed Up, Create Mechanical Drive and High Curve Rails.
+- Create Food sandwiches now stack to 64.
+
+Removed:
+- Lightspeed: about 450 MB less RAM, the game takes about 15 s longer to start.
+- Skyblocks (heavy sky rendering cost). Its blocks are gone from the world.
+- Fast Item Frames.
+
+Updated:
+- Create Propulsion 2.1: thrust is now shown in pN (ComputerCraft values change too), tilt adapters are deprecated, wings become copycat wings, new RCS thrusters.
+- Create Aeronautics, Create High Skies, Loconautics, Gadgets and Gizmos, Create Lanterns, Create Food, Kaleidoscope Cookery, Addictives, Analog Audio.
+- Let It Walk 1.0 with Walker Pistons and Walker Convoys.
+- Simple Voice Chat, Sound Physics Remastered, JEI, Schematic Checker, Create Sky, Quark, Sophisticated Backpacks, FancyMenu and about 40 more.
+
+Fixes:
+- Fewer stutters from the world map and from large particle bursts.
+- Smoother frames near many thrusters and while wearing goggles.
+- Clouds and other settings you changed are no longer reset by an update.
+
+Changes:
+- New installs and updates set the recommended RAM for your PC once per version.
+
+
+# Skybound SMP Season 2, v2.78
+
+Fixes:
+- Fixed the world rendering completely black for some players, only the HUD was visible.
+
+
 # Skybound SMP Season 2, v2.77
 
 Removed:
@@ -302,28 +335,6 @@ Fixes:
 
 Changes:
 - Recipes that needed Mekanism items were removed or reworked. Logic Mechanism, Processor and Guidance Mechanism no longer need control circuits.
-
-
-# Skybound SMP Season 2, v2.59
-
-Added:
-- Create: Construction Site, Create: Lightworks, Aero Fuel, Let It Walk, Let It Walk Remote Control and The Block of Sky.
-- Create: Integrated Farming is back.
-- Omni Speed Controller, a block that combines two large cogwheels with a rotation speed controller.
-
-Removed:
-- Gadgets and Gizmos no longer has the Gyro Redstone Bridge and the Virtual Orientation Source. Its blocks and items are gone from the world.
-
-Fixes:
-- Elevators and other Create contraptions no longer vanish at a distance.
-- Double name tag on players wearing a mantle.
-- Stack Upgrade Tier 1 can be crafted again.
-- Creative only items no longer show up in JEI.
-- Startup warning screens and the extra config buttons on the main menu are gone.
-
-Changes:
-- Most mods updated, including Gadgets and Gizmos 2.0.0 and Industrial Hellscape 1.3 with new blocks.
-- Balance: AeroEngine jets, kerosene and hydrogen thrusters, Water Thrusters and tier 3 and 4 Gadgets and Gizmos propulsion upgrades are weaker, Ion Thrusters use more power and lose their multiblock thrust bonus. Existing ships may need more engines to fly.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
