@@ -9,9 +9,7 @@ mods/Camerapture-1.10.12+mc1.21.1-neoforge.jar	1977667	3db10aed46406980cab2fccc1
 mods/Clumps-neoforge-1.21.1-19.0.0.1.jar	18382	fa2576297c7bd12b28aa7070e8141792bd66da4c	https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar
 mods/Controlling-neoforge-1.21.1-19.0.7.jar	77540	64b06920d5af018ae39f95fb32543e25f620e093	https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar
 mods/Create Encased-1.21.1-1.10.1-fix1.jar	3396620	2499c4fb1c18638206f230d55b7c8335e621ee78	https://cdn.modrinth.com/data/hSSqdyU1/versions/tFR79nyG/Create%20Encased-1.21.1-1.10.1-fix1.jar
-mods/Create-Mechanical-Drive-1.1.0.jar	2429877	9d3f6c307603bcc0a60fa81c5646f93a4409fc80	https://cdn.modrinth.com/data/xSgBWYL8/versions/Of7Oeqd4/Create-Mechanical-Drive-1.1.0.jar
 mods/CreateDragonsPlus-1.11.9.jar	1085674	67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb	https://cdn.modrinth.com/data/dzb1a5WV/versions/b0u9vk8C/CreateDragonsPlus-1.11.9.jar
-mods/CreateLazyTick-2.7.35-6.0.10-neoforge-1.21.1.jar	503083	fcf03d6f7c91e86c8018871debce87efc1406b21	https://cdn.modrinth.com/data/Z0d7hFh4/versions/3IO9CZSD/CreateLazyTick-2.7.35-6.0.10-neoforge-1.21.1.jar
 mods/CreateNumismatics-1.1.0+neoforge-mc1.21.1.jar	1894517	5cd4817442ae95f886a2d31534166e9883ed4bb2	https://cdn.modrinth.com/data/Jdbbtt0i/versions/kVi3TESX/CreateNumismatics-1.1.0%2Bneoforge-mc1.21.1.jar
 mods/Design-n-Decor-1.21.1-2.2b.jar	6329899	ff5f0411a3d82e15d69b65617128f6d54e818e1b	https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar
 mods/ElysiumAPI-1.21.1-2.0.1.jar	307526	01754addbc1d0607d81fcd37e0605138bec4ceaf	https://cdn.modrinth.com/data/6YTvv3aI/versions/d2JaQ362/ElysiumAPI-1.21.1-2.0.1.jar
@@ -50,7 +48,6 @@ mods/StorageDrawers-neoforge-1.21.1-13.11.4.jar	1131420	b8e11e3d1fd63fd1a0d9277e
 mods/StreamsReflowing-1.21.1-neoforge-2.17.5.jar	3540813	2f378b6569ce216126eec41dde35b4eaa8122e52	https://cdn.modrinth.com/data/oLS8HdJ1/versions/9Phpmmh2/StreamsReflowing-1.21.1-neoforge-2.17.5.jar
 mods/TFMW-CE-2.1.2.jar	245453	1abb01e943de3d36a61e1224c1946151ed6fe0eb	https://edge.forgecdn.net/files/9063/422/TFMW-CE-2.1.2.jar
 mods/Trackwright-1.3.0-neoforge-mc1.21.1.jar	758216	c9863cfacf2b32e879ed72840099beef25cffd07	https://edge.forgecdn.net/files/9977/136/Trackwright-1.3.0-neoforge-mc1.21.1.jar
-mods/TreeChop-1.21.1-neoforge-0.19.3.jar	517750	7bf7c1bde0f574e3fb9077115a2d4f59e534486c	https://cdn.modrinth.com/data/gHoB7SHO/versions/iLXWmfax/TreeChop-1.21.1-neoforge-0.19.3.jar
 mods/Twigs-1.21.1-3.1.2.jar	2711016	528c54b099afc36ae50c408ce9bfb78a28bdea8b	https://cdn.modrinth.com/data/RG50cUrX/versions/r1egimV5/Twigs-1.21.1-3.1.2.jar
 mods/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar	2088408	c7bcae645d9c505b2bb68c97648008c65cd69621	https://cdn.modrinth.com/data/YaZEkFmd/versions/2UHpqeLs/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar
 mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar	63870495	12871e5330f8b33df7740a975047fc9a584d0387	https://cdn.modrinth.com/data/6xwxDTgf/versions/mGS7BxD4/VanillaBackport-neoforge-1.21.1-1.2.2.jar
@@ -124,7 +121,6 @@ mods/create-central-kitchen-2.6.2b.jar	511818	796355e592455c84c4eee8b7cd998734a9
 mods/create-enchantment-industry-2.5.4b.jar	1607432	48be078caf6be2b3e43787418625618dc39b7ae1	https://cdn.modrinth.com/data/JWGBpFUP/versions/L6VSDdC4/create-enchantment-industry-2.5.4b.jar
 mods/create-gunsmithing-1.21.1-1.4.9.jar	1819221	b93931be985419f5ac021116e8fd166ce62e92de	https://cdn.modrinth.com/data/7KCNsGPM/versions/AmBZCjMo/create-gunsmithing-1.21.1-1.4.9.jar
 mods/create-high-skies-0.4.3.jar	95792	39aab428c98b686f55479144f45accf4a4d89831	https://edge.forgecdn.net/files/9748/592/create-high-skies-0.4.3.jar
-mods/create-infinite-railways-0.3.1.jar	1409892	45679e7dd7478ecace6ea399d2f5dc2f12311fa6	https://cdn.modrinth.com/data/vxjWPILz/versions/ydCa8OFZ/create-infinite-railways-0.3.1.jar
 mods/create-linear-engineering-0.8.6.jar	322513	e8a3822a1bd9d2b9e55c17d03061eba2d0f0b7d5	https://edge.forgecdn.net/files/9663/364/create-linear-engineering-0.8.6.jar
 mods/create-more-girder-2.2.0-neo.jar	1405828	07ecbb5eb51d3caf1c4b66cb44220d8eec9a647d	https://cdn.modrinth.com/data/sPg2LVAd/versions/SCfU8JVq/create-more-girder-2.2.0-neo.jar
 mods/create-new-age-1.2.0+neoforge-mc1.21.1.jar	1644485	849df57070ffa75c2446b9c460d03f6b49fa089e	https://cdn.modrinth.com/data/FTeXqI9v/versions/IwtuwMZy/create-new-age-1.2.0%2Bneoforge-mc1.21.1.jar
@@ -270,7 +266,7 @@ mods/let-it-walk-propulsion-fix-0.1.1.jar	83809	d021c296aed39447d15933aec1ed9a0b
 mods/let_it_walk-1.0.0.jar	1177338	dd12570531aa60466067c677ae0da29bb7200ca5	https://edge.forgecdn.net/files/9867/986/let_it_walk-1.0.0.jar
 mods/lever-drugster-1.8.8.jar	477209	5a523e3966260bc85b3e4e0b3af966d0019126cb	https://cdn.modrinth.com/data/GQNtImhh/versions/epR68IoB/lever-drugster-1.8.8.jar
 mods/lithium-neoforge-0.15.4+mc1.21.1.jar	774220	97212e45c963730bbfc7c44780df99317814c21b	https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar
-mods/lithosphere-1.9.jar	1178986	1197851f35c71bebf308afa6334ff2f523437d0c	https://cdn.modrinth.com/data/iv9jp2k9/versions/U5WCfdKO/lithosphere-1.9.jar
+mods/lithosphere-1.8.2.jar	984074	1a81d09d9ab376f80b77619a8ed7d2439cc3890d	https://cdn.modrinth.com/data/iv9jp2k9/versions/aatZx6pq/lithosphere-1.8.2.jar
 mods/lithostitched-1.8.1-neoforge-21.1.jar	1023751	88cdded5b617e19b4d2676948b5550699de23578	https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar
 mods/little-tiles-compt-create-1.1.4.jar	26469	f1f5ab369617afca74ac5efc645590a76cde7e6d	https://edge.forgecdn.net/files/9564/16/little-tiles-compt-create-1.1.4.jar
 mods/loconautics-0.1.4BETA.jar	5282590	d79a687e210fa889a62d5b282ad4e48604d9732d	https://cdn.modrinth.com/data/VeDZqxHa/versions/UFlwCsft/loconautics-0.1.4BETA.jar
@@ -309,13 +305,11 @@ mods/nowheel-2.1.1+1.21.1neoforge.jar	86568	83c6885a3e980ffbd458e89b6e5bcceb410e
 mods/ntgl-1.21.1-3.2.0.jar	3965533	706a7b91a8f46c4773d01f7a0137b6aaf271e33b	https://cdn.modrinth.com/data/5m2kV8xK/versions/zd7xJnqO/ntgl-1.21.1-3.2.0.jar
 mods/numilb-1.0.0.jar	38869	8c0614651921035222b2c13c4374aad9c1d11734	https://edge.forgecdn.net/files/8067/171/numilb-1.0.0.jar
 mods/numismaticgacha-1.0.jar	675035	82dea0255f1b7a88c3835fc2c36dd986953a02a4	https://edge.forgecdn.net/files/9354/411/numismaticgacha-1.0.jar
-mods/obbcrashfix-1.0.0.jar	2617	06f56f348d4ec53ce1f8bd8f7f7d42c45f087272	https://cdn.modrinth.com/data/UwzQRF4j/versions/8YG5mlPN/obbcrashfix-1.0.0.jar
 mods/offroadstepup-0.5.1.jar	347149	7c1933962a57de032010a437ec76dfd565901541	https://cdn.modrinth.com/data/SFV6RPwE/versions/aaIULYZb/offroadstepup-0.5.1.jar
 mods/ornamentum-1.4.5.jar	1260569	5209e9f021605b4a94d1c36c8ca8544d9664802e	https://cdn.modrinth.com/data/Un40pxuW/versions/2GE1nMUR/ornamentum-1.4.5.jar
 mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar	46623	a8bb6e25807682e72c23bf4065f3cd5f6373ece3	https://cdn.modrinth.com/data/c7m1mi73/versions/2C41Q8WX/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar
 mods/paintablesigns-neoforge-1.21.1-0.7.0.jar	119790	83b81824b0a6541cb009d2c16b5b3e7ffc1cb9e1	https://edge.forgecdn.net/files/8647/472/paintablesigns-neoforge-1.21.1-0.7.0.jar
 mods/pandas_decor-1.4.1-neoforge-1.21.1.jar	4039739	2c475a5bd3abf75d309ad45630d5373bc45f9170	https://cdn.modrinth.com/data/D43YGXcf/versions/qda20fmM/pandas_decor-1.4.1-neoforge-1.21.1.jar
-mods/pantographsandwires-neoforge-1.21.1-beta-0.2.3-C6.jar	2030764	44ac4b3d476c2a2b824ea8bf4bc8bb124edd74c9	https://cdn.modrinth.com/data/VzdCnMqW/versions/CbRqaEft/pantographsandwires-neoforge-1.21.1-beta-0.2.3-C6.jar
 mods/particle_core-0.3.3+1.21+neoforge.jar	138375	f859d68818e522fb00056d3ed1603ca4300eb681	https://cdn.modrinth.com/data/RSeLon5O/versions/2QF4NhZD/particle_core-0.3.3%2B1.21%2Bneoforge.jar
 mods/photon-neoforge-1.21.1-2.2.11.a-all.jar	7519935	844d444bcdb0fb1529a3624efce8275e1227f80c	https://cdn.modrinth.com/data/gzevkJbM/versions/AuO2sGZM/photon-neoforge-1.21.1-2.2.11.a-all.jar
 mods/player-animation-lib-forge-2.0.4+1.21.1.jar	203149	05be8ddcc78532b9a5520c718edc6c971cd0057c	https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar
@@ -326,7 +320,6 @@ mods/powergrid-mc1.21.1-0.6.2.jar	5738480	e09452dac8202e31f282149d45c49dcdb218bd
 mods/pretty_in_pink-1.0.4-1.21.1.jar	1075764	e8e07b512fa00a4310ea21c260434d39eae312e3	https://cdn.modrinth.com/data/sNPHd5e4/versions/Fwmuel1c/pretty_in_pink-1.0.4-1.21.1.jar
 mods/prickle-neoforge-1.21.1-21.1.11.jar	84812	5174059ecf97340a0de5ef211b938de26c4eaa36	https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar
 mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar	1451120	fd584167f1277aef5411a98a22390c65cabe6e07	https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar
-mods/pwsablefix-1.5.4.jar	198634	9f526eff0d9beb05ddb479a36872bf146b256371	https://edge.forgecdn.net/files/9785/763/pwsablefix-1.5.4.jar
 mods/railways-0.3.0-beta.2+neoforge-mc1.21.1.jar	18728584	82a28ce51fdbc583477d7ae7c4c94cc6d23ec2b4	https://cdn.modrinth.com/data/L3Jv0QZI/versions/czVeSmZo/railways-0.3.0-beta.2%2Bneoforge-mc1.21.1.jar
 mods/railwaysuntold-1.21.1-neoforge-1.2.2.jar	1725755	a6ca8ffa029f97b82d371d4b80bc0d25abb07a48	https://cdn.modrinth.com/data/R7r9n6Wu/versions/guWxFvi4/railwaysuntold-1.21.1-neoforge-1.2.2.jar
 mods/rechiseled-1.2.6-neoforge-mc1.21.jar	11526036	a7ca83d2f99520233bfa9ce769a157fe05201639	https://cdn.modrinth.com/data/B0g2vT6l/versions/6muGRqvu/rechiseled-1.2.6-neoforge-mc1.21.jar
@@ -367,7 +360,6 @@ mods/sophisticatedcore-1.21.1-1.5.44.2506.jar	1857409	b5a2a4dfa3f95502b1f83b6278
 mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar	204230	f1903e867a71cbdc3078caf957372b9959482cfb	https://cdn.modrinth.com/data/qyVF9oeo/versions/85fA7L1W/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar
 mods/soundculling-2.1.0.jar	78518	2a1346cd49b9efbcab2638746527a01c3cad217d	https://cdn.modrinth.com/data/sFgqI5oP/versions/slFd6BMg/soundculling-2.1.0.jar
 mods/spark-1.10.124-neoforge.jar	3642581	9430cc2ab64ff89d698be593769fb9f9ee4efae6	https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar
-mods/stackable-armor-trims-neoforge-3.0.0+1.21.1.jar	286642	485f1f932bd6f817fe1a2156dacd565219ea7f5c	https://cdn.modrinth.com/data/gRn99EsZ/versions/Ir5bpvk7/stackable-armor-trims-neoforge-3.0.0%2B1.21.1.jar
 mods/stellarcreateoptimization-neoforge-1.21.1-1.1.4.jar	1989477	e4114af32db5530352f73433959dd25baa0d4a7a	https://edge.forgecdn.net/files/9926/271/stellarcreateoptimization-neoforge-1.21.1-1.1.4.jar
 mods/still-life-0.1.1.jar	4714182	7e066d72ebc4e78f42f49ea9bd899b89b8fc5105	https://cdn.modrinth.com/data/fK6aflho/versions/Jerfht2T/still-life-0.1.1.jar
 mods/storage-drawers-create-compat-1.0.1.jar	1321464	721fbc60d3df917b587f5d6e65cd39960b297bd0	https://cdn.modrinth.com/data/c8JYP4m3/versions/akK0oNH8/storage-drawers-create-compat-1.0.1.jar
@@ -410,6 +402,7 @@ mods/xaerominimap-neoforge-1.21.1-26.6.0.jar	2186351	551e8e2aa3498b506cc949a7460
 mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar	1427078	2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f	https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar
 mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar	1118651	fe270c9f6e0a8142cf316944087f5109cef08bbb	https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar
 mods/yuushya-1.21.0-neoforge-2.3.0.jar	28197448	060f0961b08031d8054bebcf5328ce03797babb5	https://cdn.modrinth.com/data/lfVtagkm/versions/L2HpYsbq/yuushya-1.21.0-neoforge-2.3.0.jar
+shaderpacks/Aurora's Shaders.zip	403810	25fcf50b3292264d0eba6ea9c14a926310238651	https://cdn.modrinth.com/data/hgAKxFQg/versions/dF60Go3s/Aurora%27s%20Shaders.zip
 shaderpacks/ComplementaryReimagined_r5.8.1.zip	546925	5a021081f0178ed91dd911194071465ab0a4348b	https://cdn.modrinth.com/data/HVnmMxH1/versions/yCCduG44/ComplementaryReimagined_r5.8.1.zip
 shaderpacks/Noble v1.9.6.zip	11490778	75134379c93dfd2b5526db74d12cadc1f93267b4	https://cdn.modrinth.com/data/sclYVqbt/versions/3cIADbit/Noble%20v1.9.6.zip
 shaderpacks/Solas Shader V3.7.zip	1241525	0b8296fccb872babba488acec206816c7b48e222	https://cdn.modrinth.com/data/EpQFjzrQ/versions/WcoEHPPx/Solas%20Shader%20V3.7.zip
