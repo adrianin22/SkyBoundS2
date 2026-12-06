@@ -1,2 +1,2 @@
-Skybound SMP Season 2, v2.79
-Create Propulsion 2.1, Let It Walk 1.0, Lightspeed removed, about 80 mod updates.
+Skybound SMP Season 2, v2.80
+Lower memory use, Lightworks coloured light off by default, Mechanical Drive, Infinite Railways and Pantographs removed.
