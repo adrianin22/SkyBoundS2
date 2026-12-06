@@ -1,0 +1,25 @@
+Removed:
+- Create Mechanical Drive. Its blocks and items are gone from the world.
+- Create Infinite Railways. Its blocks and items are gone from the world.
+- Pantographs and Wires. Its blocks and items are gone from the world.
+- Beach Ball can no longer be crafted. Balls you already own stay.
+
+Fixes:
+- Fixed a crash when someone near you was morphed into a pig.
+- Fixed a duplicated ring when leaving the build plots.
+- Fixed new and regenerated chunks not matching the terrain around them (Lithosphere back to 1.8.2).
+- Fixed rare freezes caused by the audio driver.
+- Fewer stutters when new blocks, items and furniture come into view.
+- Chat emoji and images no longer stutter the game while loading.
+- Less memory used after changing dimension.
+- Lower server memory use when ships and contraptions load and save.
+- Screenshots (F2) show the chat line and the Send to chat button again for players with Essential.
+
+Changes:
+- Coloured light from Create Lightworks lamps is off by default, a big FPS gain near many lights. Turn it back on in the Lightworks client config.
+- Lower game memory use: smaller world map image cache, music streamed instead of loaded whole, lighter mod loading.
+- Ender pearls vanish after 30 s in flight or 3 s nearly still (no pearl stasis).
+- Walkers and constructs can no longer carry creative or banned blocks.
+- Propulsion Liquid Burner recipe uses a Blast Furnace instead of a Blaze Burner.
+- New recipe for the Ion Thruster.
+- Rockcutting Wheel takes mining enchantments.
