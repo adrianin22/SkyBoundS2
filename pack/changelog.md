@@ -1,3 +1,32 @@
+# Skybound SMP Season 2, v2.80
+
+Removed:
+- Create Mechanical Drive. Its blocks and items are gone from the world.
+- Create Infinite Railways. Its blocks and items are gone from the world.
+- Pantographs and Wires. Its blocks and items are gone from the world.
+- Beach Ball can no longer be crafted. Balls you already own stay.
+
+Fixes:
+- Fixed a crash when someone near you was morphed into a pig.
+- Fixed a duplicated ring when leaving the build plots.
+- Fixed new and regenerated chunks not matching the terrain around them (Lithosphere back to 1.8.2).
+- Fixed rare freezes caused by the audio driver.
+- Fewer stutters when new blocks, items and furniture come into view.
+- Chat emoji and images no longer stutter the game while loading.
+- Less memory used after changing dimension.
+- Lower server memory use when ships and contraptions load and save.
+- Screenshots (F2) show the chat line and the Send to chat button again for players with Essential.
+
+Changes:
+- Coloured light from Create Lightworks lamps is off by default, a big FPS gain near many lights. Turn it back on in the Lightworks client config.
+- Lower game memory use: smaller world map image cache, music streamed instead of loaded whole, lighter mod loading.
+- Ender pearls vanish after 30 s in flight or 3 s nearly still (no pearl stasis).
+- Walkers and constructs can no longer carry creative or banned blocks.
+- Propulsion Liquid Burner recipe uses a Blast Furnace instead of a Blaze Burner.
+- New recipe for the Ion Thruster.
+- Rockcutting Wheel takes mining enchantments.
+
+
 # Skybound SMP Season 2, v2.79
 
 Added:
@@ -277,48 +306,6 @@ Fixes:
 Changes:
 - Chromeware updated to 1.2.1.
 - Sable Watch updated to 1.2.1.
-
-
-# Skybound SMP Season 2, v2.63
-
-Added:
-- Create: Loconautics, Create trains now run on Sable ships.
-
-Fixes:
-- Fixed Vista TVs crashing the game when playing a video (WaterMedia 3.0.1).
-- Video playback on Vista TVs loads in the background again with the new WaterMedia, no freeze when the first TV starts.
-- Fixed server stutter when Sable ships move near unloaded chunks.
-- Less server lag from Create: Tracks vehicles and Hose Pulleys.
-- Chat names and prefixes cost less server time.
-
-
-# Skybound SMP Season 2, v2.62
-
-Added:
-- Kerria, faster animated textures (client).
-- Jasione, less memory churn and fewer lag spikes from garbage collection.
-- Create: Smart Bounds, Create machines skip rendering when they are off screen (client).
-
-Removed:
-- Uncharted Seas, Create: Integrated Farming and SN Assets. Their blocks and items are gone from the world.
-- Glaidens Vista Improvements (client).
-
-Fixes:
-- Fixed missing depth on the Create Lanterns flight aura and Lodestone effects shown on Vista TVs.
-
-Changes:
-- The Fishing Net from Create: Integrated Farming now comes with Skybound Extras and works the same, also on Sable ships. Nets placed before are gone, craft new ones with the same recipe.
-- Create machines hidden behind walls no longer run their animations on your screen, and Create: Tracks suspension updates less often far away, for better FPS.
-- Stack Upgrade Tier 1 can be crafted again.
-- Weavers Paradise cosplays and the player plushie are now crafted instead of found in chests. Rename a plushie with a rename token to change its skin.
-- The Simulated Rubies Chunk Loader is back in JEI and craftable, placing it is still restricted.
-- The Create: Gadgets and Gizmos Smart Vault is no longer available.
-
-
-# Skybound SMP Season 2, v2.61
-
-Removed:
-- Trackwork, Let It Walk, Let It Walk Remote and Create: Construction Site. Their blocks and items are gone from the world.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
