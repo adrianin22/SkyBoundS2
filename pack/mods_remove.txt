@@ -1678,3 +1678,9 @@ mods/pwsablefix-1.5.4.jar
 mods/skyboundclientpatches-1.31.0.jar
 mods/skyboundsable-1.0.0.jar
 kubejs/server_scripts/skybound_51_plunger_overworld.js
+mods/skyboundclientpatches-1.35.0.jar
+kubejs/data/create_sa/recipes/hydraulic_engine_recipe.json
+kubejs/data/create_sa/recipes/steam_engine_recipe.json
+kubejs/data/create_sa/recipes/magma_cream_recipe.json
+kubejs/data/create_sa/recipes/heat_engine_recipe.json
+kubejs/data/create_sa/recipes/sponge_pressing.json
