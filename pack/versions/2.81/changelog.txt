@@ -1,0 +1,11 @@
+Fixes:
+- Fixed a crash that could close the game after a few minutes or when opening the inventory, caused by Java running out of space for compiled code.
+- Steadier FPS in bases with many chests and machines.
+- Beacons check their beam less often, which lowers their FPS cost.
+- Collision checks near ships do less work.
+
+Changes:
+- Far away Create machines update less often on your screen, for steadier FPS in big bases. Nearby machines look the same and production is not affected.
+- A beacon beam can take up to 1 second to follow a change.
+- New option in the Skybound launcher window, "Use Skybound JVM arguments". It is on by default and it applies the crash fix, so keep it on unless you use your own Java settings.
+- If the launcher window asks you to close the launcher and open it again, do it once so the new settings apply.
