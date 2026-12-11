@@ -1,3 +1,18 @@
+# Skybound SMP Season 2, v2.81
+
+Fixes:
+- Fixed a crash that could close the game after a few minutes or when opening the inventory, caused by Java running out of space for compiled code.
+- Steadier FPS in bases with many chests and machines.
+- Beacons check their beam less often, which lowers their FPS cost.
+- Collision checks near ships do less work.
+
+Changes:
+- Far away Create machines update less often on your screen, for steadier FPS in big bases. Nearby machines look the same and production is not affected.
+- A beacon beam can take up to 1 second to follow a change.
+- New option in the Skybound launcher window, "Use Skybound JVM arguments". It is on by default and it applies the crash fix, so keep it on unless you use your own Java settings.
+- If the launcher window asks you to close the launcher and open it again, do it once so the new settings apply.
+
+
 # Skybound SMP Season 2, v2.80
 
 Removed:
@@ -306,48 +321,6 @@ Fixes:
 Changes:
 - Chromeware updated to 1.2.1.
 - Sable Watch updated to 1.2.1.
-
-
-# Skybound SMP Season 2, v2.63
-
-Added:
-- Create: Loconautics, Create trains now run on Sable ships.
-
-Fixes:
-- Fixed Vista TVs crashing the game when playing a video (WaterMedia 3.0.1).
-- Video playback on Vista TVs loads in the background again with the new WaterMedia, no freeze when the first TV starts.
-- Fixed server stutter when Sable ships move near unloaded chunks.
-- Less server lag from Create: Tracks vehicles and Hose Pulleys.
-- Chat names and prefixes cost less server time.
-
-
-# Skybound SMP Season 2, v2.62
-
-Added:
-- Kerria, faster animated textures (client).
-- Jasione, less memory churn and fewer lag spikes from garbage collection.
-- Create: Smart Bounds, Create machines skip rendering when they are off screen (client).
-
-Removed:
-- Uncharted Seas, Create: Integrated Farming and SN Assets. Their blocks and items are gone from the world.
-- Glaidens Vista Improvements (client).
-
-Fixes:
-- Fixed missing depth on the Create Lanterns flight aura and Lodestone effects shown on Vista TVs.
-
-Changes:
-- The Fishing Net from Create: Integrated Farming now comes with Skybound Extras and works the same, also on Sable ships. Nets placed before are gone, craft new ones with the same recipe.
-- Create machines hidden behind walls no longer run their animations on your screen, and Create: Tracks suspension updates less often far away, for better FPS.
-- Stack Upgrade Tier 1 can be crafted again.
-- Weavers Paradise cosplays and the player plushie are now crafted instead of found in chests. Rename a plushie with a rename token to change its skin.
-- The Simulated Rubies Chunk Loader is back in JEI and craftable, placing it is still restricted.
-- The Create: Gadgets and Gizmos Smart Vault is no longer available.
-
-
-# Skybound SMP Season 2, v2.61
-
-Removed:
-- Trackwork, Let It Walk, Let It Walk Remote and Create: Construction Site. Their blocks and items are gone from the world.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
