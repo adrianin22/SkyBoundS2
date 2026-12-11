@@ -1,3 +1,18 @@
+# Skybound SMP Season 2, v2.81
+
+Fixes:
+- Fixed a crash that could close the game after a few minutes or when opening the inventory, caused by Java running out of space for compiled code.
+- Steadier FPS in bases with many chests and machines.
+- Beacons check their beam less often, which lowers their FPS cost.
+- Collision checks near ships do less work.
+
+Changes:
+- Far away Create machines update less often on your screen, for steadier FPS in big bases. Nearby machines look the same and production is not affected.
+- A beacon beam can take up to 1 second to follow a change.
+- New option in the Skybound launcher window, "Use Skybound JVM arguments". It is on by default and it applies the crash fix, so keep it on unless you use your own Java settings.
+- If the launcher window asks you to close the launcher and open it again, do it once so the new settings apply.
+
+
 # Skybound SMP Season 2, v2.80
 
 Removed:
@@ -286,26 +301,6 @@ Removed:
 Better FPS:
 - Added Vanillin, Create IceCream, GeckoLib Better FPS, PartiCull and Create Tick Control.
 - Removed Create FPS Optimizer, Create Better FPS, Saturn, Noisium, ZFastNoise, AI Improvements, SSRD, Irisveil and Colorwheel.
-
-
-# Skybound SMP Season 2, v2.64
-
-Added:
-- Create: Step Up, mechanical legs for Create Aeronautics builds. Its items are not craftable yet.
-- Liquid Hydrogen: freeze TFMG hydrogen in a steel vat with freezers and burn it in thrusters.
-- Steel vats can split water into hydrogen and oxygen, and freeze oxygen into thruster oxidizer.
-- High Skies gas cells now accept TFMG hydrogen.
-
-Fixes:
-- Fixed Quantum Tuner cooldowns (Chromeware).
-- Fixed cyber arms with TACZ guns (Chromeware).
-- Fixed some Create Food, Addictives and Create Teleporters recipes failing to load.
-- Fixed the undyed Industrial Cogwheel not being dyeable (Create: Dreams and Desires).
-- Some gameplay blocks that could not be broken can now be mined.
-
-Changes:
-- Chromeware updated to 1.2.1.
-- Sable Watch updated to 1.2.1.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
