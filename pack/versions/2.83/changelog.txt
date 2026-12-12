@@ -1,0 +1,11 @@
+Removed:
+- Tizio's Space Project and its AeroShips addon. Their blocks and items are gone from the world.
+- AeroPortals, ships can no longer travel through portals.
+- Visual Creative Tab Editor.
+- Sinytra Connector and Forgified Fabric API (faster startup, less RAM).
+
+Changes:
+- AeroCockpit weapons are disabled. The rest of the cockpit parts still work.
+- Chromeware skill shards, Data Shard, Body Pod and Identity Scrambler are disabled.
+- The Petrol's Parts Redstone Programmer is disabled.
+- Suit Yourself and AeroCockpit cannot be used in the build dimension.
