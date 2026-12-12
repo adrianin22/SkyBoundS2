@@ -1,3 +1,18 @@
+# Skybound SMP Season 2, v2.83
+
+Removed:
+- Tizio's Space Project and its AeroShips addon. Their blocks and items are gone from the world.
+- AeroPortals, ships can no longer travel through portals.
+- Visual Creative Tab Editor.
+- Sinytra Connector and Forgified Fabric API (faster startup, less RAM).
+
+Changes:
+- AeroCockpit weapons are disabled. The rest of the cockpit parts still work.
+- Chromeware skill shards, Data Shard, Body Pod and Identity Scrambler are disabled.
+- The Petrol's Parts Redstone Programmer is disabled.
+- Suit Yourself and AeroCockpit cannot be used in the build dimension.
+
+
 # Skybound SMP Season 2, v2.82
 
 Fixes:
@@ -300,25 +315,6 @@ Changes:
 - Standing in Liquid Hydrogen freezes you, faster than powder snow. Leather armour still protects you from the damage.
 - Heavy Water mixing now uses an iron nugget instead of an Ender Pearl.
 - Loconautics blocks and items now have dye colour tags.
-
-
-# Skybound SMP Season 2, v2.65
-
-Added:
-- Copycat Casing (Skybound Extras): encase shafts and give them the look of any block.
-- Heavy Water.
-- Liquid Hydrogen has its own textures and bucket, and more thrust.
-- Chromatic Compound, Shadow Steel and Refined Radiance are craftable again.
-- Create Submarine floaters can be picked up with sneak and wrench.
-
-Removed:
-- Easy NPC. Station NPCs and their shops are gone.
-- FTB Quests. The quest book is gone.
-- Biomancy, Biofactory, Hemodynamics, Cluttered, Voxelized Furniture, Januszowo Clothes, Saros Road Signs, Display Delight, Droingo's Harpoons, Sticky Wheels, CC Graphics, Local Expanders, Create Blueprinted, AeroEngine, Sable Scale, Space Compat. Their blocks and items are gone from the world.
-
-Better FPS:
-- Added Vanillin, Create IceCream, GeckoLib Better FPS, PartiCull and Create Tick Control.
-- Removed Create FPS Optimizer, Create Better FPS, Saturn, Noisium, ZFastNoise, AI Improvements, SSRD, Irisveil and Colorwheel.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
