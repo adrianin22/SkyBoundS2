@@ -1,3 +1,21 @@
+# Skybound SMP Season 2, v2.82
+
+Fixes:
+- Fixed the Create Big Cannons cast iron recipes.
+
+Changes:
+- New mod: Suit Yourself, build a suit out of blocks and wear it.
+- New mod: AeroCockpit, cockpit instruments and controls for ships.
+- New mods: Create: Station Ahead, Create: Towables and Petrol's Parts.
+- New mod: Tizio's Space Project with its AeroShips addon. Space travel is locked for now.
+- New block: Slidy Copycat, a copycat that slides like ice.
+- Chromeware updated to 1.4.3, with new implants and quickhacks. Their recipes follow the harder server recipes.
+- Removed Estrogen, Create Estrogen, PowerChip, Create Station Essentials, Automated Logistics, Gravity Changer, Beat Lamp, Create Underpressure, LittleTiles, Immersive Computing and Create Autonavigation. Their items and blocks are gone.
+- Removed WaterMedia (unused video library, 150 MB smaller download).
+- Removed WI-Zoom and Inventory Management.
+- Updated around 30 mods, including Create Radar, Jade, Quark, Supplementaries, Sophisticated Backpacks, FTB Chunks and FancyMenu.
+
+
 # Skybound SMP Season 2, v2.81
 
 Fixes:
@@ -282,25 +300,6 @@ Changes:
 - Standing in Liquid Hydrogen freezes you, faster than powder snow. Leather armour still protects you from the damage.
 - Heavy Water mixing now uses an iron nugget instead of an Ender Pearl.
 - Loconautics blocks and items now have dye colour tags.
-
-
-# Skybound SMP Season 2, v2.65
-
-Added:
-- Copycat Casing (Skybound Extras): encase shafts and give them the look of any block.
-- Heavy Water.
-- Liquid Hydrogen has its own textures and bucket, and more thrust.
-- Chromatic Compound, Shadow Steel and Refined Radiance are craftable again.
-- Create Submarine floaters can be picked up with sneak and wrench.
-
-Removed:
-- Easy NPC. Station NPCs and their shops are gone.
-- FTB Quests. The quest book is gone.
-- Biomancy, Biofactory, Hemodynamics, Cluttered, Voxelized Furniture, Januszowo Clothes, Saros Road Signs, Display Delight, Droingo's Harpoons, Sticky Wheels, CC Graphics, Local Expanders, Create Blueprinted, AeroEngine, Sable Scale, Space Compat. Their blocks and items are gone from the world.
-
-Better FPS:
-- Added Vanillin, Create IceCream, GeckoLib Better FPS, PartiCull and Create Tick Control.
-- Removed Create FPS Optimizer, Create Better FPS, Saturn, Noisium, ZFastNoise, AI Improvements, SSRD, Irisveil and Colorwheel.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
