@@ -1,2 +1,2 @@
-Skybound SMP Season 2, v2.82
-New mods for suits, cockpits, towing and space, a big Chromeware update, and a cleanup of mods that were barely used.
+Skybound SMP Season 2, v2.83
+Space Project, AeroPortals and a few extra mods are gone, AeroCockpit weapons and some Chromeware items are disabled, and the pack starts a bit faster.
