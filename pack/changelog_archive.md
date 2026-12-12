@@ -1,3 +1,21 @@
+# Skybound SMP Season 2, v2.82
+
+Fixes:
+- Fixed the Create Big Cannons cast iron recipes.
+
+Changes:
+- New mod: Suit Yourself, build a suit out of blocks and wear it.
+- New mod: AeroCockpit, cockpit instruments and controls for ships.
+- New mods: Create: Station Ahead, Create: Towables and Petrol's Parts.
+- New mod: Tizio's Space Project with its AeroShips addon. Space travel is locked for now.
+- New block: Slidy Copycat, a copycat that slides like ice.
+- Chromeware updated to 1.4.3, with new implants and quickhacks. Their recipes follow the harder server recipes.
+- Removed Estrogen, Create Estrogen, PowerChip, Create Station Essentials, Automated Logistics, Gravity Changer, Beat Lamp, Create Underpressure, LittleTiles, Immersive Computing and Create Autonavigation. Their items and blocks are gone.
+- Removed WaterMedia (unused video library, 150 MB smaller download).
+- Removed WI-Zoom and Inventory Management.
+- Updated around 30 mods, including Create Radar, Jade, Quark, Supplementaries, Sophisticated Backpacks, FTB Chunks and FancyMenu.
+
+
 # Skybound SMP Season 2, v2.81
 
 Fixes:
@@ -301,26 +319,6 @@ Removed:
 Better FPS:
 - Added Vanillin, Create IceCream, GeckoLib Better FPS, PartiCull and Create Tick Control.
 - Removed Create FPS Optimizer, Create Better FPS, Saturn, Noisium, ZFastNoise, AI Improvements, SSRD, Irisveil and Colorwheel.
-
-
-# Skybound SMP Season 2, v2.64
-
-Added:
-- Create: Step Up, mechanical legs for Create Aeronautics builds. Its items are not craftable yet.
-- Liquid Hydrogen: freeze TFMG hydrogen in a steel vat with freezers and burn it in thrusters.
-- Steel vats can split water into hydrogen and oxygen, and freeze oxygen into thruster oxidizer.
-- High Skies gas cells now accept TFMG hydrogen.
-
-Fixes:
-- Fixed Quantum Tuner cooldowns (Chromeware).
-- Fixed cyber arms with TACZ guns (Chromeware).
-- Fixed some Create Food, Addictives and Create Teleporters recipes failing to load.
-- Fixed the undyed Industrial Cogwheel not being dyeable (Create: Dreams and Desires).
-- Some gameplay blocks that could not be broken can now be mined.
-
-Changes:
-- Chromeware updated to 1.2.1.
-- Sable Watch updated to 1.2.1.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
