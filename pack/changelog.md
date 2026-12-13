@@ -1,3 +1,18 @@
+# Skybound SMP Season 2, v2.84
+
+Added:
+- Growth Lamp, speeds up crops in front of it, powered by Electro Energetics and Voltworks wires.
+
+Removed:
+- Create: Power Grid. Its blocks and items are gone from the world.
+
+Fixes:
+- Fixed a memory leak with oxidized blocks that filled up RAM in long sessions.
+
+Changes:
+- The menu for keys shared by several actions now only opens on the keys you choose in Options, Skybound, Choose shared keys. None are chosen by default.
+
+
 # Skybound SMP Season 2, v2.83
 
 Removed:
