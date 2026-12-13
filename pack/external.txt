@@ -10,7 +10,6 @@ mods/Clumps-neoforge-1.21.1-19.0.0.1.jar	18382	fa2576297c7bd12b28aa7070e8141792b
 mods/Controlling-neoforge-1.21.1-19.0.7.jar	77540	64b06920d5af018ae39f95fb32543e25f620e093	https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar
 mods/Create Encased-1.21.1-1.10.1-fix1.jar	3396620	2499c4fb1c18638206f230d55b7c8335e621ee78	https://cdn.modrinth.com/data/hSSqdyU1/versions/tFR79nyG/Create%20Encased-1.21.1-1.10.1-fix1.jar
 mods/CreateDragonsPlus-1.11.9.jar	1085674	67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb	https://cdn.modrinth.com/data/dzb1a5WV/versions/b0u9vk8C/CreateDragonsPlus-1.11.9.jar
-mods/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar	504211	67ad3b5766c8965804cd2fcf5b3ee3fe1f1b537d	https://cdn.modrinth.com/data/Z0d7hFh4/versions/SKKe0Z1S/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar
 mods/CreateNumismatics-1.1.0+neoforge-mc1.21.1.jar	1894517	5cd4817442ae95f886a2d31534166e9883ed4bb2	https://cdn.modrinth.com/data/Jdbbtt0i/versions/kVi3TESX/CreateNumismatics-1.1.0%2Bneoforge-mc1.21.1.jar
 mods/Design-n-Decor-1.21.1-2.2b.jar	6329899	ff5f0411a3d82e15d69b65617128f6d54e818e1b	https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar
 mods/ElysiumAPI-1.21.1-2.0.1.jar	307526	01754addbc1d0607d81fcd37e0605138bec4ceaf	https://cdn.modrinth.com/data/6YTvv3aI/versions/d2JaQ362/ElysiumAPI-1.21.1-2.0.1.jar
@@ -51,7 +50,6 @@ mods/TFMW-CE-2.1.2.jar	245453	1abb01e943de3d36a61e1224c1946151ed6fe0eb	https://e
 mods/Trackwright-1.3.0-neoforge-mc1.21.1.jar	758216	c9863cfacf2b32e879ed72840099beef25cffd07	https://edge.forgecdn.net/files/9977/136/Trackwright-1.3.0-neoforge-mc1.21.1.jar
 mods/TreeChop-1.21.1-neoforge-0.19.3.jar	517750	7bf7c1bde0f574e3fb9077115a2d4f59e534486c	https://cdn.modrinth.com/data/gHoB7SHO/versions/iLXWmfax/TreeChop-1.21.1-neoforge-0.19.3.jar
 mods/Twigs-1.21.1-3.1.2.jar	2711016	528c54b099afc36ae50c408ce9bfb78a28bdea8b	https://cdn.modrinth.com/data/RG50cUrX/versions/r1egimV5/Twigs-1.21.1-3.1.2.jar
-mods/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar	2088408	c7bcae645d9c505b2bb68c97648008c65cd69621	https://cdn.modrinth.com/data/YaZEkFmd/versions/2UHpqeLs/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar
 mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar	63870495	12871e5330f8b33df7740a975047fc9a584d0387	https://cdn.modrinth.com/data/6xwxDTgf/versions/mGS7BxD4/VanillaBackport-neoforge-1.21.1-1.2.2.jar
 mods/XaeroPlus-2.37.3+neoforge-1.21.1-WM1.47.0-MM26.6.0.jar	8192576	17a0c109604b2b206b2624997886cdbc9b2d56ec	https://cdn.modrinth.com/data/EnPUzSTg/versions/rX0FtAw1/XaeroPlus-2.37.3%2Bneoforge-1.21.1-WM1.47.0-MM26.6.0.jar
 mods/Zeta-1.1-41.jar	763764	494fda38fd83341e5b72d026e79218e61c2d9212	https://cdn.modrinth.com/data/MVARlG2f/versions/K1ud4eOu/Zeta-1.1-41.jar
@@ -156,7 +154,6 @@ mods/create_train_parts-0.6.1-1.21.1-6.0.10-281.jar	1301674	dcda1ecbe4b0dd59bd5b
 mods/create_train_perspective-1.1.1.jar	200650	dccdad2ea27ee6a0918e43ede1b911541be77289	https://cdn.modrinth.com/data/MAuPqvf1/versions/dR2F5bfH/create_train_perspective-1.1.1.jar
 mods/create_tweaked_controllers-1.21.1-1.2.7.jar	303343	6358da213d0eff982c3431a8d004a3e912f7957a	https://cdn.modrinth.com/data/H6bJ8Ju4/versions/csCe2v7f/create_tweaked_controllers-1.21.1-1.2.7.jar
 mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar	235239	ed0ff71df9bfe3b66b97c51a2834031084300a65	https://cdn.modrinth.com/data/N9QToVpw/versions/AEMRNsNS/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar
-mods/create_vibrant_vaults-0.3.2.jar	2687938	d0dbdde6318c4dd4ede1d2c091f1a64896ba872a	https://cdn.modrinth.com/data/hddN8ksR/versions/t17qYXjn/create_vibrant_vaults-0.3.2.jar
 mods/createaddition-1.7.2.jar	1772844	8e7158d3144b1ee97e58092fe006675b0e09f6d8	https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar
 mods/createadditionallogistics-1.21.1-1.4.5.jar	953230	6acf4d30516b6bf66928aa5d79d6bac6283de44e	https://cdn.modrinth.com/data/CZaz7aje/versions/soesZiME/createadditionallogistics-1.21.1-1.4.5.jar
 mods/createatomic-1.3.2.jar	1054429	fd3dfd5aa1b542183503ae994f77c1818a41e763	https://cdn.modrinth.com/data/giAM4A67/versions/oThfqrw3/createatomic-1.3.2.jar
@@ -308,7 +305,6 @@ mods/photon-neoforge-1.21.1-2.2.12-all.jar	8532364	cbd66258f954fa97d9f5283c2adaa
 mods/player-animation-lib-forge-2.0.4+1.21.1.jar	203149	05be8ddcc78532b9a5520c718edc6c971cd0057c	https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar
 mods/polymorph-neoforge-1.2.0+1.21.1.jar	172671	fa6c5fa8a21229c85d564b47c73df7160b3bd4df	https://cdn.modrinth.com/data/tagwiZkJ/versions/9yWvrF5o/polymorph-neoforge-1.2.0%2B1.21.1.jar
 mods/ponderjs-neoforge-1.21.1-2.4.0.jar	1571893	9c35c5c31a613d58fc06e591e455bccfc3de6022	https://cdn.modrinth.com/data/5A34Stj8/versions/BqhDf7W8/ponderjs-neoforge-1.21.1-2.4.0.jar
-mods/powergrid-mc1.21.1-0.6.2.jar	5738480	e09452dac8202e31f282149d45c49dcdb218bd54	https://cdn.modrinth.com/data/eWiBLJ9R/versions/jCkPHjmP/powergrid-mc1.21.1-0.6.2.jar
 mods/pretty_in_pink-1.0.4-1.21.1.jar	1075764	e8e07b512fa00a4310ea21c260434d39eae312e3	https://cdn.modrinth.com/data/sNPHd5e4/versions/Fwmuel1c/pretty_in_pink-1.0.4-1.21.1.jar
 mods/prickle-neoforge-1.21.1-21.1.11.jar	84812	5174059ecf97340a0de5ef211b938de26c4eaa36	https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar
 mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar	1451120	fd584167f1277aef5411a98a22390c65cabe6e07	https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar
