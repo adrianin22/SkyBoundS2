@@ -1749,3 +1749,6 @@ mods/connector-2.0.0-beta.17+1.21.1-full.jar
 mods/forgified-fabric-api-0.116.15+2.3.5+1.21.1.jar
 mods/visual_creative_tab_editor-neoforge-1.21.1-2.3.3.jar
 kubejs/server_scripts/skybound_199_tsp_space_block.js
+mods/powergrid-mc1.21.1-0.6.2.jar
+mods/skyboundclientpatches-1.36.0.jar
+mods/skyboundextras-1.18.0.jar
