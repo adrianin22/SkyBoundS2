@@ -1,0 +1,26 @@
+Added:
+- Create Plastics (polymer pellets, filament, 3D printed figurines, dyed pipes and furniture).
+- Create: Frogport Reworked (more configurable and reliable Frogports).
+- Create: Horns n Whistles (bells, horns and foghorns for trains and Aeronautics vehicles).
+- Skybound Statue, statues of players built from blocks.
+- Ok Zoomer, a zoom key (client).
+- Growth Factory Light: place them in a line, wire one end, and they grow crops up to 15 blocks below.
+
+Removed:
+- Aero Cockpit, it cost a lot of frame time. Its blocks and items are gone from the world.
+- Create Springs, Create Clothes, Style and Threads, Deco Illuminated and Chapters. Their blocks and items are gone from the world.
+- Bathymetry (client).
+- Railways Untold.
+- Let It Walk Propulsion Fix, it crashed the world. Walkers in Jet mode push against thrusters again.
+
+Fixes:
+- Fixed RAM slowly filling up after changing dimensions several times.
+- Fixed holding a Suit Yourself hat blanking the inventory, JEI and titles, the hat now shows as a plain item in slots and in your hand.
+- Fixed trains derailing on wide curves at speed.
+
+Changes:
+- Updated 49 mods, among them Create Engines, Create Train Parts, Supplementaries, Collective, Sound Physics, Simple Voice Chat and Discord Chat.
+- Malahit Monitors can now be placed horizontally, on floors and ceilings.
+- Growth Lamps now use 480 W at 240 V (was 120 W) and grow faster with higher voltage, up to 233 V.
+- Bulk Haunting Dragon's Breath now has a 12.5% chance to give a Ghast Tear.
+- The Potato graphics preset now also turns off shaders, sound physics and many heavy particle and light effects, Default brings them back.
