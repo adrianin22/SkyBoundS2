@@ -1,3 +1,33 @@
+# Skybound SMP Season 2, v2.85
+
+Added:
+- Create Plastics (polymer pellets, filament, 3D printed figurines, dyed pipes and furniture).
+- Create: Frogport Reworked (more configurable and reliable Frogports).
+- Create: Horns n Whistles (bells, horns and foghorns for trains and Aeronautics vehicles).
+- Skybound Statue, statues of players built from blocks.
+- Ok Zoomer, a zoom key (client).
+- Growth Factory Light: place them in a line, wire one end, and they grow crops up to 15 blocks below.
+
+Removed:
+- Aero Cockpit, it cost a lot of frame time. Its blocks and items are gone from the world.
+- Create Springs, Create Clothes, Style and Threads, Deco Illuminated and Chapters. Their blocks and items are gone from the world.
+- Bathymetry (client).
+- Railways Untold.
+- Let It Walk Propulsion Fix, it crashed the world. Walkers in Jet mode push against thrusters again.
+
+Fixes:
+- Fixed RAM slowly filling up after changing dimensions several times.
+- Fixed holding a Suit Yourself hat blanking the inventory, JEI and titles, the hat now shows as a plain item in slots and in your hand.
+- Fixed trains derailing on wide curves at speed.
+
+Changes:
+- Updated 49 mods, among them Create Engines, Create Train Parts, Supplementaries, Collective, Sound Physics, Simple Voice Chat and Discord Chat.
+- Malahit Monitors can now be placed horizontally, on floors and ceilings.
+- Growth Lamps now use 480 W at 240 V (was 120 W) and grow faster with higher voltage, up to 233 V.
+- Bulk Haunting Dragon's Breath now has a 12.5% chance to give a Ghast Tear.
+- The Potato graphics preset now also turns off shaders, sound physics and many heavy particle and light effects, Default brings them back.
+
+
 # Skybound SMP Season 2, v2.84
 
 Added:
@@ -271,46 +301,6 @@ Changes:
 Fixes:
 - Fixed a crash on startup (KubeJS TFMG).
 - LittleTiles rolled back to the previous build, the newer one crashed the server.
-
-
-# Skybound SMP Season 2, v2.68
-
-Added:
-- Create: Engine Engineer (build your own engines).
-- Contract Board, daily personal, global and team delivery contracts that pay spurs.
-- Command menu, open /commands for a clickable menu of every command you can use.
-- Invisible Block, a solid block you cannot see, for builds.
-- Willow and flowering willow wood sets.
-- Create Offroad: Narrow Roads (compact wheel mounts for small cars), credits to Novi1i.
-- Create: Skys (3D clouds and local storms).
-- Create: Oxidation (Create copper machinery now oxidizes, can be waxed and scraped).
-- Living Wind, LittleTiles Create compat, Walker Pistons, Create Airspace, Deco Illuminated.
-- Pantographs and Wires (with Spanish cantilevers), Linear Engineering, Infinite Railways.
-- Giant Cogwheels, Create Lighting, World Wide Power Grid, Schematic Folders (client).
-- Lift n Load is back.
-- Let It Walk is back with Skybound recipes.
-- New pets.
-- pctype API on every computer: pctype.get() returns "tablet", "pocket", "turtle" or "computer".
-
-Removed:
-- Create: Step Up, replaced by Let It Walk. Its blocks and items are gone from the world.
-
-Fixes:
-- Performance and bug fixes for Sable ships, MALAHIT, Tracks+ and CBC Modern Warfare recipes.
-- Fixed collisions with distant contraptions.
-- Going Ballistic rolled back to 0.3.1, shells fly like before.
-- Removed old unused textures and files, smaller download.
-
-Changes:
-- Loconautics updated to 0.1.3 (train performance fixes), experimental features enabled (boilers, diesel, industrial fluids, screw link, handbrake).
-- 60+ mods updated.
-- Recipe and JEI cleanups.
-
-
-# Skybound SMP Season 2, v2.67
-
-## Fixes
-- When Mojang's login servers fail, the disconnect screen now shows a short message instead of a whole web page, and always has a Back to Title Screen button.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
