@@ -1,3 +1,48 @@
+# Skybound SMP Season 2, v2.85
+
+Added:
+- Create Plastics (polymer pellets, filament, 3D printed figurines, dyed pipes and furniture).
+- Create: Frogport Reworked (more configurable and reliable Frogports).
+- Create: Horns n Whistles (bells, horns and foghorns for trains and Aeronautics vehicles).
+- Skybound Statue, statues of players built from blocks.
+- Ok Zoomer, a zoom key (client).
+- Growth Factory Light: place them in a line, wire one end, and they grow crops up to 15 blocks below.
+
+Removed:
+- Aero Cockpit, it cost a lot of frame time. Its blocks and items are gone from the world.
+- Create Springs, Create Clothes, Style and Threads, Deco Illuminated and Chapters. Their blocks and items are gone from the world.
+- Bathymetry (client).
+- Railways Untold.
+- Let It Walk Propulsion Fix, it crashed the world. Walkers in Jet mode push against thrusters again.
+
+Fixes:
+- Fixed RAM slowly filling up after changing dimensions several times.
+- Fixed holding a Suit Yourself hat blanking the inventory, JEI and titles, the hat now shows as a plain item in slots and in your hand.
+- Fixed trains derailing on wide curves at speed.
+
+Changes:
+- Updated 49 mods, among them Create Engines, Create Train Parts, Supplementaries, Collective, Sound Physics, Simple Voice Chat and Discord Chat.
+- Malahit Monitors can now be placed horizontally, on floors and ceilings.
+- Growth Lamps now use 480 W at 240 V (was 120 W) and grow faster with higher voltage, up to 233 V.
+- Bulk Haunting Dragon's Breath now has a 12.5% chance to give a Ghast Tear.
+- The Potato graphics preset now also turns off shaders, sound physics and many heavy particle and light effects, Default brings them back.
+
+
+# Skybound SMP Season 2, v2.84
+
+Added:
+- Growth Lamp, speeds up crops in front of it, powered by Electro Energetics and Voltworks wires.
+
+Removed:
+- Create: Power Grid. Its blocks and items are gone from the world.
+
+Fixes:
+- Fixed a memory leak with oxidized blocks that filled up RAM in long sessions.
+
+Changes:
+- The menu for keys shared by several actions now only opens on the keys you choose in Options, Skybound, Choose shared keys. None are chosen by default.
+
+
 # Skybound SMP Season 2, v2.83
 
 Removed:
@@ -296,25 +341,6 @@ Changes:
 
 ## Fixes
 - When Mojang's login servers fail, the disconnect screen now shows a short message instead of a whole web page, and always has a Back to Title Screen button.
-
-
-# Skybound SMP Season 2, v2.66
-
-## Performance
-- Gun animations from NTGL now only update for guns that are actually on screen, and leftover data from dead entities is cleaned up. Big FPS gain around many armed players and mobs.
-- Sandevistan no longer costs FPS while it is not active.
-- New toggle in Video Settings to switch the Create Ice Cream graphics preset between Performance and Balanced.
-- Fewer lighting updates from lights on moving contraptions.
-- Dynamic lights now use the fastest update mode.
-
-## Fixes
-- Copycat Casing no longer makes the blocks behind it disappear.
-
-## Changes
-- Liquid Hydrogen thrusters are stronger (thrust 2.3x to 3.0x), it now beats kerosene.
-- Standing in Liquid Hydrogen freezes you, faster than powder snow. Leather armour still protects you from the damage.
-- Heavy Water mixing now uses an iron nugget instead of an Ender Pearl.
-- Loconautics blocks and items now have dye colour tags.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
