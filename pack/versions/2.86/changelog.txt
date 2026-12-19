@@ -1,0 +1,2 @@
+Fixes:
+- Fixed the game not starting after the 2.85 update (Veil needed a newer Sodium).
