@@ -1,3 +1,9 @@
+# Skybound SMP Season 2, v2.86
+
+Fixes:
+- Fixed the game not starting after the 2.85 update (Veil needed a newer Sodium).
+
+
 # Skybound SMP Season 2, v2.85
 
 Added:
