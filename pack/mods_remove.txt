@@ -1812,7 +1812,6 @@ mods/supermartijn642corelib-1.1.27-neoforge-mc1.21.jar
 mods/supplementaries-1.21.1-4.1.6-neoforge.jar
 mods/tfmgjs-1.21.1-1.2.3-skyboundpatch.jar
 mods/txnilib-neoforge-1.0.24-1.21.1.jar
-mods/veil-neoforge-1.21.1-4.5.2.jar
 mods/voicechat-neoforge-1.21.1-2.6.27.jar
 mods/vortylib-neoforge-1.3.1.jar
 kubejs/assets/createsprings/models/block/debug.json
@@ -1824,3 +1823,4 @@ kubejs/client_scripts/skybound_202_aerocockpit_weapons_hide.js
 kubejs/server_scripts/skybound_123_portative_steam_engine_obliterator.js
 kubejs/server_scripts/skybound_202_aerocockpit_weapons.js
 kubejs/server_scripts/skybound_61_obsidian_plate_seq.js
+mods/veil-neoforge-1.21.1-4.6.0.jar
