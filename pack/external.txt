@@ -9,6 +9,7 @@ mods/Camerapture-1.10.12+mc1.21.1-neoforge.jar	1977667	3db10aed46406980cab2fccc1
 mods/Clumps-neoforge-1.21.1-19.0.0.1.jar	18382	fa2576297c7bd12b28aa7070e8141792bd66da4c	https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar
 mods/Controlling-neoforge-1.21.1-19.0.7.jar	77540	64b06920d5af018ae39f95fb32543e25f620e093	https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar
 mods/Create Encased-1.21.1-1.10.1-fix1.jar	3396620	2499c4fb1c18638206f230d55b7c8335e621ee78	https://cdn.modrinth.com/data/hSSqdyU1/versions/tFR79nyG/Create%20Encased-1.21.1-1.10.1-fix1.jar
+mods/CreateDragonsPlus-1.11.9.jar	1085674	67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb	https://cdn.modrinth.com/data/dzb1a5WV/versions/b0u9vk8C/CreateDragonsPlus-1.11.9.jar
 mods/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar	504211	67ad3b5766c8965804cd2fcf5b3ee3fe1f1b537d	https://cdn.modrinth.com/data/Z0d7hFh4/versions/SKKe0Z1S/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar
 mods/CreateNumismatics-1.1.0+neoforge-mc1.21.1.jar	1894517	5cd4817442ae95f886a2d31534166e9883ed4bb2	https://cdn.modrinth.com/data/Jdbbtt0i/versions/kVi3TESX/CreateNumismatics-1.1.0%2Bneoforge-mc1.21.1.jar
 mods/Design-n-Decor-1.21.1-2.2b.jar	6329899	ff5f0411a3d82e15d69b65617128f6d54e818e1b	https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar
@@ -37,6 +38,7 @@ mods/OverflowingBars-v21.1.1-1.21.1-NeoForge.jar	78482	a9dea4b9ef893fc955512ff2d
 mods/PartiCull-neoforge-1.21.1-v2.2.jar	144417	ad0b537a724e6b7660b8ceed30ad0aaa292cc22a	https://cdn.modrinth.com/data/lXsuozds/versions/tFZ8CpaR/PartiCull-neoforge-1.21.1-v2.2.jar
 mods/Patchouli-1.21.1-93-NEOFORGE.jar	646777	5413bb9b8fc35ebe46b06b48bf9afafbd8471140	https://cdn.modrinth.com/data/nU0bVIaL/versions/BIogJv2D/Patchouli-1.21.1-93-NEOFORGE.jar
 mods/Placebo-1.21.1-9.9.4.jar	326063	007d52a42020a331d5272495f6d676e0ad1a2c13	https://cdn.modrinth.com/data/tCkE8p2N/versions/B5zbSVlT/Placebo-1.21.1-9.9.4.jar
+mods/Platform-neoforge-1.21.1-1.4.2.jar	550771	38947983b65b08bffdcbbc347949a7bc5c6426e1	https://cdn.modrinth.com/data/i6fiqm5y/versions/rh4p4ixM/Platform-neoforge-1.21.1-1.4.2.jar
 mods/Psi-neoforge-1.21.1-110.jar	2553645	f4be150631efd276e780b7cc693a71d565ce3e21	https://cdn.modrinth.com/data/pOeA0exL/versions/j9TFdTKC/Psi-neoforge-1.21.1-110.jar
 mods/Quark-4.1-490.jar	13843829	5c8accd6aac0a80ba65ce5ab63324baaa7c1e5a0	https://cdn.modrinth.com/data/qnQsVE2z/versions/EAcIW3dC/Quark-4.1-490.jar
 mods/ResourcePackOverrides-v21.1.0-1.21.1-NeoForge.jar	83035	42dddb70cc645a864596439ea95bd56e7a5561ed	https://cdn.modrinth.com/data/YsFycamt/versions/xf3H2eJV/ResourcePackOverrides-v21.1.0-1.21.1-NeoForge.jar
