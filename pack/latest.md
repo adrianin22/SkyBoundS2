@@ -1,2 +1,2 @@
-Skybound SMP Season 2, v2.86
-Hotfix: the game starts again after the 2.85 update.
+Skybound SMP Season 2, v2.87
+NeoForge 21.1.268, 34 mod updates and recipe fixes. Close Prism once when the updater asks.
