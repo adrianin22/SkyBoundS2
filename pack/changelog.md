@@ -1,3 +1,13 @@
+# Skybound SMP Season 2, v2.88
+
+Fixes:
+- Fixed the game not starting after the 2.87 update (Walker Convoys needed the new Sable).
+- Fixed walking and climbing on ships and scaled structures with Sable 2.0.7 (Pym).
+
+Changes:
+- The Create Sticker can be used again.
+
+
 # Skybound SMP Season 2, v2.87
 
 Important:
