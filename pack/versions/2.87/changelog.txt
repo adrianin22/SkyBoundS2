@@ -1,0 +1,16 @@
+Important:
+- NeoForge is updated to 21.1.268. The updater switches it for you, then asks you to close Prism Launcher completely once. Open it again and press Play.
+
+Fixes:
+- Fixed the server join screen overlapping the Cancel button on tall or small windows, it now scales with the window.
+- Fixed Create Big Cannons steel recipes (alloy steel mixing, forge steel compacting) missing from JEI and machines.
+- Fixed Create Plastics fractionation taking crude oil from other mods, it now only takes its own.
+
+Changes:
+- Updated 34 mods, among them Sable, Sodium, Sodium Extra, Veil, Chromeware, CC: Tweaked, Create Engines, Create Avionics, Curios, Supplementaries, Collective and DriveBySable.
+- Ship Control Module is craftable again, it only works in the Overworld.
+- Smoke Alarm is disabled.
+- Kerenzikov, Lore Accurate Kerenzikov and Defenzikov implants are disabled.
+- Create Plastics items cannot be used in the build dimension.
+- Tracks of the same width can be swapped in the stonecutter, Create Plastics liquid dyes now need a heated mixer.
+- Lower RAM use on the client.
