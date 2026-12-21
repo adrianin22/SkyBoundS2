@@ -1863,3 +1863,5 @@ mods/tfmgjs-1.21.1-1.2.5.jar
 mods/veil-neoforge-1.21.1-4.5.2.jar
 mods/vira-1.1.4.jar
 mods/walker-pistons-0.2.2.jar
+mods/pym-0.8.5-skyboundpatch.jar
+mods/walker-convoys-0.1.1-skyboundpatch.jar
