@@ -508,12 +508,12 @@
         {
             "downloads": {
                 "artifact": {
-                    "sha1": "e49cb05a4d0902455201b708239d62b246dbb1f7",
-                    "size": 6972025,
-                    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.259/neoforge-21.1.259-installer.jar"
+                    "sha1": "616fbe33217edd12e7a74b0264176efa831a1cdd",
+                    "size": 6992416,
+                    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar"
                 }
             },
-            "name": "net.neoforged:neoforge:21.1.259:installer"
+            "name": "net.neoforged:neoforge:21.1.268:installer"
         },
         {
             "downloads": {
@@ -1244,19 +1244,19 @@
         {
             "downloads": {
                 "artifact": {
-                    "path": "net/neoforged/neoforge/21.1.259/neoforge-21.1.259-universal.jar",
-                    "sha1": "134fd9049bb11dbff14712ea055fc44affa32efc",
-                    "size": 3552792,
-                    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.259/neoforge-21.1.259-universal.jar"
+                    "path": "net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar",
+                    "sha1": "f3e3e761291caa64274042cddc3ca65457a1a214",
+                    "size": 3565563,
+                    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar"
                 }
             },
-            "name": "net.neoforged:neoforge:21.1.259:universal"
+            "name": "net.neoforged:neoforge:21.1.268:universal"
         }
     ],
-    "minecraftArguments": "--username ${auth_player_name} --version ${version_name} --gameDir ${game_directory} --assetsDir ${assets_root} --assetIndex ${assets_index_name} --uuid ${auth_uuid} --accessToken ${auth_access_token} --userType ${user_type} --versionType ${version_type} --fml.neoForgeVersion 21.1.259 --fml.fmlVersion 4.0.45 --fml.mcVersion 1.21.1 --fml.neoFormVersion 20240808.144430 --launchTarget forgeclient",
+    "minecraftArguments": "--username ${auth_player_name} --version ${version_name} --gameDir ${game_directory} --assetsDir ${assets_root} --assetIndex ${assets_index_name} --uuid ${auth_uuid} --accessToken ${auth_access_token} --userType ${user_type} --versionType ${version_type} --fml.neoForgeVersion 21.1.268 --fml.fmlVersion 4.0.45 --fml.mcVersion 1.21.1 --fml.neoFormVersion 20240808.144430 --launchTarget forgeclient",
     "name": "NeoForge",
     "order": 5,
-    "releaseTime": "2026-10-10T20:53:27.347263+00:00",
+    "releaseTime": "2026-11-26T02:32:39.426189+00:00",
     "requires": [
         {
             "equals": "1.21.1",
@@ -1265,5 +1265,5 @@
     ],
     "type": "release",
     "uid": "net.neoforged",
-    "version": "21.1.259"
+    "version": "21.1.268"
 }
