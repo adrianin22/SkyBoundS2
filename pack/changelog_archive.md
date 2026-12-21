@@ -1,3 +1,29 @@
+# Skybound SMP Season 2, v2.87
+
+Important:
+- NeoForge is updated to 21.1.268. The updater switches it for you, then asks you to close Prism Launcher completely once. Open it again and press Play.
+
+Fixes:
+- Fixed the server join screen overlapping the Cancel button on tall or small windows, it now scales with the window.
+- Fixed Create Big Cannons steel recipes (alloy steel mixing, forge steel compacting) missing from JEI and machines.
+- Fixed Create Plastics fractionation taking crude oil from other mods, it now only takes its own.
+
+Changes:
+- Updated 34 mods, among them Sable, Sodium, Sodium Extra, Veil, Chromeware, CC: Tweaked, Create Engines, Create Avionics, Curios, Supplementaries, Collective and DriveBySable.
+- Ship Control Module is craftable again, it only works in the Overworld.
+- Smoke Alarm is disabled.
+- Kerenzikov, Lore Accurate Kerenzikov and Defenzikov implants are disabled.
+- Create Plastics items cannot be used in the build dimension.
+- Tracks of the same width can be swapped in the stonecutter, Create Plastics liquid dyes now need a heated mixer.
+- Lower RAM use on the client.
+
+
+# Skybound SMP Season 2, v2.86
+
+Fixes:
+- Fixed the game not starting after the 2.85 update (Veil needed a newer Sodium).
+
+
 # Skybound SMP Season 2, v2.85
 
 Added:
@@ -301,46 +327,6 @@ Changes:
 Fixes:
 - Fixed a crash on startup (KubeJS TFMG).
 - LittleTiles rolled back to the previous build, the newer one crashed the server.
-
-
-# Skybound SMP Season 2, v2.68
-
-Added:
-- Create: Engine Engineer (build your own engines).
-- Contract Board, daily personal, global and team delivery contracts that pay spurs.
-- Command menu, open /commands for a clickable menu of every command you can use.
-- Invisible Block, a solid block you cannot see, for builds.
-- Willow and flowering willow wood sets.
-- Create Offroad: Narrow Roads (compact wheel mounts for small cars), credits to Novi1i.
-- Create: Skys (3D clouds and local storms).
-- Create: Oxidation (Create copper machinery now oxidizes, can be waxed and scraped).
-- Living Wind, LittleTiles Create compat, Walker Pistons, Create Airspace, Deco Illuminated.
-- Pantographs and Wires (with Spanish cantilevers), Linear Engineering, Infinite Railways.
-- Giant Cogwheels, Create Lighting, World Wide Power Grid, Schematic Folders (client).
-- Lift n Load is back.
-- Let It Walk is back with Skybound recipes.
-- New pets.
-- pctype API on every computer: pctype.get() returns "tablet", "pocket", "turtle" or "computer".
-
-Removed:
-- Create: Step Up, replaced by Let It Walk. Its blocks and items are gone from the world.
-
-Fixes:
-- Performance and bug fixes for Sable ships, MALAHIT, Tracks+ and CBC Modern Warfare recipes.
-- Fixed collisions with distant contraptions.
-- Going Ballistic rolled back to 0.3.1, shells fly like before.
-- Removed old unused textures and files, smaller download.
-
-Changes:
-- Loconautics updated to 0.1.3 (train performance fixes), experimental features enabled (boilers, diesel, industrial fluids, screw link, handbrake).
-- 60+ mods updated.
-- Recipe and JEI cleanups.
-
-
-# Skybound SMP Season 2, v2.67
-
-## Fixes
-- When Mojang's login servers fail, the disconnect screen now shows a short message instead of a whole web page, and always has a Back to Title Screen button.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
