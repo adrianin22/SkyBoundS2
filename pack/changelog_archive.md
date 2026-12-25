@@ -1,3 +1,17 @@
+# Skybound SMP Season 2, v2.90
+
+Added:
+- Loconautics 0.1.5 BETA: grates, smokestacks, a Giesl Ejector, headlights in four sizes, Copycat Lights and bolted industrial casings, shafts, cogwheels and pipes, many of them in 16 colors.
+- New train parts from Loconautics: Narrow and Wide Boiler Bogeys, bogey chassis, wheels, coupling rods, pistons and valve motion.
+- Industrial Nozzle Socket and 16 colored Nozzle Sockets.
+
+Removed:
+- The old gray Nozzle Socket from Loconautics. Any you had placed or stored are gone, craft the new Industrial Nozzle Socket and place it in the same spot.
+
+Fixes:
+- Curved tracks built on ships stay visible with the new Loconautics version.
+
+
 # Skybound SMP Season 2, v2.89
 
 Added:
@@ -293,26 +307,6 @@ Changes:
 - Pets reworked: Bee castes, riding and Mega Plush; Mothling, Cogling and Wispkin rebalanced.
 - Immersive Furniture updated to 0.5.0.
 - Title screen cleaned up.
-
-
-# Skybound SMP Season 2, v2.72
-
-Added:
-- Fleet panel (/fleet or keybind): see your own ships and redstone links, their positions and status (Sable Watch).
-- Weighted Copycats: copycat blocks with a fixed ship weight from 8 to 350 kpg.
-- What's new screen after each update with the latest changes.
-- Skybound Settings button in Options, with the shared key menu and Potato mode toggles.
-- Shared key menu: when one key has 2 or more bindings, a radial menu lets you pick the action.
-- Server status on the title screen (players online, ping, click to join) and a new loading screen while joining.
-
-Removed:
-- Better Biome Blend (client), Sodium already handles biome blending.
-
-Changes:
-- Graphics are back to normal by default. Potato performance mode is now only applied when you turn it on in the launch window or in Options, Skybound. Everyone is reset to normal once with this update.
-- Potato mode now also caps render distance at 8, switches to Fast graphics, turns off mipmaps, clouds, entity shadows and biome blend, lowers particles and entity distance, and skips ticking entities you cannot see. Turning it off puts your previous settings back.
-- The world map keeps fewer regions in memory, which lowers RAM use.
-- /commands now lists /fleet.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
