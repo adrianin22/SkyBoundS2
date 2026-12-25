@@ -1,3 +1,10 @@
+# Skybound SMP Season 2, v2.92
+
+Improvements:
+- Shorter worst stutters while flying or moving fast, by loading the map in the background.
+- Lighter texture loading for custom furniture.
+
+
 # Skybound SMP Season 2, v2.91
 
 Fixes:
