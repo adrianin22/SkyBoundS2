@@ -1,3 +1,10 @@
+# Skybound SMP Season 2, v2.91
+
+Fixes:
+- Fixed a random crash on the loading screen.
+- Fixed a crash when leaving the server or changing dimension.
+
+
 # Skybound SMP Season 2, v2.90
 
 Added:
