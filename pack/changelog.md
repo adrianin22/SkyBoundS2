@@ -1,3 +1,25 @@
+# Skybound SMP Season 2, v2.89
+
+Added:
+- Copycat Casing now works on fluid pipes, the Create pipe and the andesite, brass and zinc pipes. Glass pipes still do not accept it.
+- Shining Stage: a camera, a monitor and video playback from a URL.
+- Hearth and Harvest: cinnamon trees.
+
+Fixes:
+- Fixed giant black or red shapes covering the screen near Create machinery.
+
+Better FPS:
+- Higher FPS and fewer stutters, most of all around cables, frost effects, ships and the Xaero map.
+- Lower RAM use, and a memory leak after changing worlds or dimensions is gone.
+- New Java options for smoother memory cleanup. The updater sets them for you.
+
+Changes:
+- Gadgets and Gizmos 2.2.4: new recipe for the Ship Dock.
+- RCS Thrusters now use stress only while firing, up to 1024 SU per nozzle at full power and 256 RPM.
+- Create: Horns n Whistles has reworked horn models.
+- Updated 24 mods, among them Create Railways Navigator, Create Deco, Create Avionics, Create Enchantment Industry, Petrol's Parts, Pym, Psi, Weaver's Paradise and Veil.
+
+
 # Skybound SMP Season 2, v2.88
 
 Fixes:
@@ -271,26 +293,6 @@ Changes:
 - Pets reworked: Bee castes, riding and Mega Plush; Mothling, Cogling and Wispkin rebalanced.
 - Immersive Furniture updated to 0.5.0.
 - Title screen cleaned up.
-
-
-# Skybound SMP Season 2, v2.72
-
-Added:
-- Fleet panel (/fleet or keybind): see your own ships and redstone links, their positions and status (Sable Watch).
-- Weighted Copycats: copycat blocks with a fixed ship weight from 8 to 350 kpg.
-- What's new screen after each update with the latest changes.
-- Skybound Settings button in Options, with the shared key menu and Potato mode toggles.
-- Shared key menu: when one key has 2 or more bindings, a radial menu lets you pick the action.
-- Server status on the title screen (players online, ping, click to join) and a new loading screen while joining.
-
-Removed:
-- Better Biome Blend (client), Sodium already handles biome blending.
-
-Changes:
-- Graphics are back to normal by default. Potato performance mode is now only applied when you turn it on in the launch window or in Options, Skybound. Everyone is reset to normal once with this update.
-- Potato mode now also caps render distance at 8, switches to Fast graphics, turns off mipmaps, clouds, entity shadows and biome blend, lowers particles and entity distance, and skips ticking entities you cannot see. Turning it off puts your previous settings back.
-- The world map keeps fewer regions in memory, which lowers RAM use.
-- /commands now lists /fleet.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
