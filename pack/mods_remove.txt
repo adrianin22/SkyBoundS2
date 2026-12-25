@@ -1894,3 +1894,5 @@ mods/veil-neoforge-1.21.1-4.6.0.jar
 mods/vira-1.1.5.jar
 mods/vortylib-neoforge-1.3.3.jar
 mods/weaversparadise-1.6.4.jar
+mods/loconautics-0.1.4BETA-skyboundpatch.jar
+mods/pym-0.8.6-skyboundpatch.jar
