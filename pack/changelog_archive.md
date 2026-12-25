@@ -1,3 +1,35 @@
+# Skybound SMP Season 2, v2.89
+
+Added:
+- Copycat Casing now works on fluid pipes, the Create pipe and the andesite, brass and zinc pipes. Glass pipes still do not accept it.
+- Shining Stage: a camera, a monitor and video playback from a URL.
+- Hearth and Harvest: cinnamon trees.
+
+Fixes:
+- Fixed giant black or red shapes covering the screen near Create machinery.
+
+Better FPS:
+- Higher FPS and fewer stutters, most of all around cables, frost effects, ships and the Xaero map.
+- Lower RAM use, and a memory leak after changing worlds or dimensions is gone.
+- New Java options for smoother memory cleanup. The updater sets them for you.
+
+Changes:
+- Gadgets and Gizmos 2.2.4: new recipe for the Ship Dock.
+- RCS Thrusters now use stress only while firing, up to 1024 SU per nozzle at full power and 256 RPM.
+- Create: Horns n Whistles has reworked horn models.
+- Updated 24 mods, among them Create Railways Navigator, Create Deco, Create Avionics, Create Enchantment Industry, Petrol's Parts, Pym, Psi, Weaver's Paradise and Veil.
+
+
+# Skybound SMP Season 2, v2.88
+
+Fixes:
+- Fixed the game not starting after the 2.87 update (Walker Convoys needed the new Sable).
+- Fixed walking and climbing on ships and scaled structures with Sable 2.0.7 (Pym).
+
+Changes:
+- The Create Sticker can be used again.
+
+
 # Skybound SMP Season 2, v2.87
 
 Important:
@@ -281,52 +313,6 @@ Changes:
 - Potato mode now also caps render distance at 8, switches to Fast graphics, turns off mipmaps, clouds, entity shadows and biome blend, lowers particles and entity distance, and skips ticking entities you cannot see. Turning it off puts your previous settings back.
 - The world map keeps fewer regions in memory, which lowers RAM use.
 - /commands now lists /fleet.
-
-
-# Skybound SMP Season 2, v2.71
-
-Added:
-- Create: Extra Copycats (new copycat blocks).
-
-Removed:
-- Create AeroFreight. Its blocks and items are gone from the world.
-- Spanish Cantilevers and Aero Encased Pipe. Their blocks and items are gone from the world.
-- Giant Cogwheels. Its blocks and items are gone from the world.
-
-Fixes:
-- Fixed singleplayer worlds kicking with "Invalid player data".
-- The Tiny Rider now moves with the bee instead of floating still.
-
-Changes:
-- Create performance mode (Sodium video settings, Skybound page) and the Create Tick Control Potato profile are now on by default. Applied once, you can change them afterwards.
-- Faster startup: Veil shader preparation uses more CPU threads and is cached between launches.
-- The launch window has a new "Potato performance mode" toggle.
-
-
-# Skybound SMP Season 2, v2.70
-
-Fixes:
-- Fixed a crash on AMD graphics when the new clouds load.
-- Train tracks no longer turn invisible.
-- Let It Walk and Walker Pistons items show in JEI again.
-- JEI now uses the pack's settings on new installs.
-
-Changes:
-- APHE and Canister medium cannon cartridges can now be made.
-- HE and APHE rockets are now crafted with packed gunpowder.
-- APDS autocannon rounds can no longer be crafted.
-- Cerisene can no longer be refined into oil products, napalm or biodiesel.
-- Clouds now sit higher, at Y 300.
-- Title screen shows the vanilla panorama and Minecraft logo again.
-- Audio dependencies for radios install automatically.
-- Contract Board rewards lowered, global contracts need much more.
-
-
-# Skybound SMP Season 2, v2.69
-
-Fixes:
-- Fixed a crash on startup (KubeJS TFMG).
-- LittleTiles rolled back to the previous build, the newer one crashed the server.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
