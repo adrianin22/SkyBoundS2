@@ -1897,3 +1897,4 @@ mods/weaversparadise-1.6.4.jar
 mods/loconautics-0.1.4BETA-skyboundpatch.jar
 mods/pym-0.8.6-skyboundpatch.jar
 mods/skyboundclientpatches-1.50.1.jar
+mods/skyboundclientpatches-1.50.2.jar
