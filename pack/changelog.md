@@ -1,3 +1,17 @@
+# Skybound SMP Season 2, v2.90
+
+Added:
+- Loconautics 0.1.5 BETA: grates, smokestacks, a Giesl Ejector, headlights in four sizes, Copycat Lights and bolted industrial casings, shafts, cogwheels and pipes, many of them in 16 colors.
+- New train parts from Loconautics: Narrow and Wide Boiler Bogeys, bogey chassis, wheels, coupling rods, pistons and valve motion.
+- Industrial Nozzle Socket and 16 colored Nozzle Sockets.
+
+Removed:
+- The old gray Nozzle Socket from Loconautics. Any you had placed or stored are gone, craft the new Industrial Nozzle Socket and place it in the same spot.
+
+Fixes:
+- Curved tracks built on ships stay visible with the new Loconautics version.
+
+
 # Skybound SMP Season 2, v2.89
 
 Added:
@@ -269,30 +283,6 @@ Removed:
 Better performance:
 - Smoother FPS: the garbage collector settings were retuned, far fewer full freezes while flying or near big factories.
 - Memory is now set automatically from your PC's RAM, unless you changed it yourself.
-
-
-# Skybound SMP Season 2, v2.73
-
-Added:
-- Wide & Narrow Gauge Bogeys (new train bogey sizes for Create trains).
-- Bank Services: player transfers (1% fee), transaction history, team account, weekly orders and loans.
-- Star Archive astrolabe: 300 achievements across 6 constellations that pay spurs.
-- Pet Corral: penned pets give area buffs. Crafted in the mechanical crafter with andesite alloy, logs and hay.
-- Global contracts now have a per team daily cap, so every team gets a share.
-
-Removed:
-- 5 unused libraries (CodeChickenLib, SmartBrainLib, AzureLib, Cristel Lib, MaFgLib).
-
-Better performance:
-- Much faster game start, roughly half the loading time before the title screen.
-- Lower RAM use while loading resources (client).
-- The updater now sets tuned garbage collector flags, unless you already picked a different GC.
-
-Changes:
-- Create Big Cannons: Going Ballistic updated to 0.3.3, more realistic ballistics.
-- Pets reworked: Bee castes, riding and Mega Plush; Mothling, Cogling and Wispkin rebalanced.
-- Immersive Furniture updated to 0.5.0.
-- Title screen cleaned up.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
