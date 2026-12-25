@@ -1,0 +1,18 @@
+Added:
+- Copycat Casing now works on fluid pipes, the Create pipe and the andesite, brass and zinc pipes. Glass pipes still do not accept it.
+- Shining Stage: a camera, a monitor and video playback from a URL.
+- Hearth and Harvest: cinnamon trees.
+
+Fixes:
+- Fixed giant black or red shapes covering the screen near Create machinery.
+
+Better FPS:
+- Higher FPS and fewer stutters, most of all around cables, frost effects, ships and the Xaero map.
+- Lower RAM use, and a memory leak after changing worlds or dimensions is gone.
+- New Java options for smoother memory cleanup. The updater sets them for you.
+
+Changes:
+- Gadgets and Gizmos 2.2.4: new recipe for the Ship Dock.
+- RCS Thrusters now use stress only while firing, up to 1024 SU per nozzle at full power and 256 RPM.
+- Create: Horns n Whistles has reworked horn models.
+- Updated 24 mods, among them Create Railways Navigator, Create Deco, Create Avionics, Create Enchantment Industry, Petrol's Parts, Pym, Psi, Weaver's Paradise and Veil.
