@@ -1,0 +1,10 @@
+Added:
+- Loconautics 0.1.5 BETA: grates, smokestacks, a Giesl Ejector, headlights in four sizes, Copycat Lights and bolted industrial casings, shafts, cogwheels and pipes, many of them in 16 colors.
+- New train parts from Loconautics: Narrow and Wide Boiler Bogeys, bogey chassis, wheels, coupling rods, pistons and valve motion.
+- Industrial Nozzle Socket and 16 colored Nozzle Sockets.
+
+Removed:
+- The old gray Nozzle Socket from Loconautics. Any you had placed or stored are gone, craft the new Industrial Nozzle Socket and place it in the same spot.
+
+Fixes:
+- Curved tracks built on ships stay visible with the new Loconautics version.
