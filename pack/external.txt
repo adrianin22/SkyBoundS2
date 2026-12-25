@@ -98,7 +98,6 @@ mods/clayworks-1.21.1-4.0.4.jar	1439011	c8aa513d7e5c70154e1ebd7980c52573a9785e7b
 mods/climbable_ropes-2.2.3.jar	104389	33c67a1602e84f23fc9e54786738b2110df93d27	https://cdn.modrinth.com/data/jImqv1M5/versions/MQNJGin9/climbable_ropes-2.2.3.jar
 mods/cloth-config-15.0.166-neoforge.jar	1164704	f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28	https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar
 mods/collective-1.21.1-9.8.jar	1807740	0ed375bfb67957a7b1f0717fe4243100b7ec9242	https://cdn.modrinth.com/data/e0M1UDsY/versions/KbNtpjar/collective-1.21.1-9.8.jar
-mods/compactflap-neoforge-1.21.1-1.0.4.1.jar	145237	0018b99ee0a82e066d1acad4de389aae2426b812	https://cdn.modrinth.com/data/Rsk2MfzV/versions/OLen1ZcN/compactflap-neoforge-1.21.1-1.0.4.1.jar
 mods/compactgearbox-1.0.2.jar	164789	c2c3b4cee586876b12356a8d8ac42cd44cda9edc	https://edge.forgecdn.net/files/8026/557/compactgearbox-1.0.2.jar
 mods/configurable-3.5.3+1.21.1-neoforge.jar	159048	694e68c671dacf418c8ed7ab543f62c80fdd0f95	https://cdn.modrinth.com/data/lGffrQ3O/versions/lycKbfGw/configurable-3.5.3%2B1.21.1-neoforge.jar
 mods/connectivity-1.21.1-7.7.jar	115891	b4900c9a46123e2c7d6bfd653abbced92aab560b	https://edge.forgecdn.net/files/9008/904/connectivity-1.21.1-7.7.jar
@@ -147,7 +146,6 @@ mods/create_plastics-1.1.2.jar	1921175	f33e809a59735bc2352c9bbbff6469b181491a03	
 mods/create_radar-5.1.3-1.21.1.jar	5736688	97223db64a0521016b4e906be02dc919cb60019e	https://cdn.modrinth.com/data/BLu2Yqfq/versions/ayKJWhGv/create_radar-5.1.3-1.21.1.jar
 mods/create_schematic_folders-1.0.1-mc1.21.1.jar	166955	deeb7e3a14f6311274dc55790ddda1b11c39c675	https://edge.forgecdn.net/files/9796/567/create_schematic_folders-1.0.1-mc1.21.1.jar
 mods/create_security-1.21.1-2.01-release.jar	244845	c23e67576e9719c40ba9188bc78780345bedb6df	https://cdn.modrinth.com/data/q4goJtip/versions/wJ86cc5f/create_security-1.21.1-2.01-release.jar
-mods/create_submarine-3.4.8.jar	12435647	5c1ae9efd408e8be0d373b36e37a0416ba4b2a19	https://cdn.modrinth.com/data/mva5q4qZ/versions/ZL3n46XL/create_submarine-3.4.8.jar
 mods/create_tilting_control-0.9.0.jar	5845684	089be051074098cfeded4dbb1940e2f569c7627f	https://cdn.modrinth.com/data/Q6i1uFzc/versions/JA0tWO5a/create_tilting_control-0.9.0.jar
 mods/create_train_parts-0.7.1-1.21.1-6.0.10-281.jar	1737317	922525d24dbf5c8ba8010f5e6da1b49573eb5b15	https://cdn.modrinth.com/data/h0bu4oDk/versions/NAN106Pt/create_train_parts-0.7.1-1.21.1-6.0.10-281.jar
 mods/create_train_perspective-1.1.1.jar	200650	dccdad2ea27ee6a0918e43ede1b911541be77289	https://cdn.modrinth.com/data/MAuPqvf1/versions/dR2F5bfH/create_train_perspective-1.1.1.jar
@@ -179,6 +177,7 @@ mods/createrailwaysnavigator-0.10.2-beta+mc1.21.1-neoforge.jar	4678699	581977d8b
 mods/createschematicchecker-3.30.63-6.0-neoforge-1.21.1.jar	487057	8e955d940e07910c1ab44b98c1095ea3fecd5ff2	https://cdn.modrinth.com/data/ULzrAD1U/versions/qVZjOC4V/createschematicchecker-3.30.63-6.0-neoforge-1.21.1.jar
 mods/createsky-0.1.2.jar	128209	f63505a620ea2ff05e9eddc1f57a9dd66ce8f7ce	https://edge.forgecdn.net/files/9772/735/createsky-0.1.2.jar
 mods/createtickcontroller-1.21.1-1.7.31.jar	3215827	268cea6049a4c546a7a7cd3a47e0479baaaee58f	https://edge.forgecdn.net/files/10564/209/createtickcontroller-1.21.1-1.7.31.jar
+mods/createwingsplus-1.4.5.jar	169661	da8d82da7651a49dda7faef7527e5bfdf0421ad7	https://cdn.modrinth.com/data/Nrxm0WXj/versions/NmJER9Ru/createwingsplus-1.4.5.jar
 mods/cupboard-1.21.1-4.4.jar	30530	2a2edafd91e922b76ef976a7edefa66f3aaa6f5f	https://edge.forgecdn.net/files/10414/983/cupboard-1.21.1-4.4.jar
 mods/curios-neoforge-9.6.1+1.21.1.jar	411934	0655348ff267e114dff016332ea7ed4527b43284	https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar
 mods/cwb-5.0.1+1.21.0.neoforge.jar	88389	552d7bb46a8d1513af0c8d8df0b44ce176176f64	https://cdn.modrinth.com/data/ETlrkaYF/versions/CiVVVQZd/cwb-5.0.1%2B1.21.0.neoforge.jar
@@ -238,7 +237,6 @@ mods/jei-1.21.1-neoforge-19.76.1.484.jar	7104181	fddcd847175d82282d6f406c9efa3ff
 mods/jeioptimizer-1.21.1-1.2.3-19.76.jar	26844	e9e76c0d03172bf43ab20fa819b36c3115fc8ccf	https://cdn.modrinth.com/data/GRvMb5oF/versions/EaulIFkA/jeioptimizer-1.21.1-1.2.3-19.76.jar
 mods/kaleidoscope_contraption-1.0.4.jar	475067	bf63d82d9851f9c846f90d1a29f44fff1268270d	https://cdn.modrinth.com/data/JCCAvv9N/versions/6ugJY3s7/kaleidoscope_contraption-1.0.4.jar
 mods/kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar	1708047	bf026cb97921749adf6155181d2f9639d37a7261	https://cdn.modrinth.com/data/r9RZvhiJ/versions/W9ILsQt7/kaleidoscopetavern-1.2.0-neoforge%2Bmc1.21.1.jar
-mods/kilagraph-neoforge-1.21.1-21.1.0.20.jar	2523604	0a8f4730b4f11411861d9cdd30525beaa5e2f649	https://cdn.modrinth.com/data/zZO0N3W6/versions/DqBNvWhB/kilagraph-neoforge-1.21.1-21.1.0.20.jar
 mods/konkrete_neoforge_1.9.9_MC_1.21.jar	618842	97771eb287d5ac7fe667d1df9493d5e54c8ca1fa	https://cdn.modrinth.com/data/J81TRJWm/versions/stJDU839/konkrete_neoforge_1.9.9_MC_1.21.jar
 mods/kotlinforforge-5.13.0-all.jar	7364729	b1d5563f4e3db9ec4a4a2b371560aa171d6de237	https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar
 mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar	1015871	3b9253fcfaa11586ce528fbc0a26175991c9408f	https://cdn.modrinth.com/data/JkxWVYwU/versions/SUeOFygw/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar
@@ -258,9 +256,7 @@ mods/logbegone-neoforge-1.21.1-1.0.3.jar	73237	ee401552a031798993fffb7c9761742bd
 mods/lootjs-neoforge-1.21.1-3.7.0.jar	247689	54ffddd1763ae4af84e9bbcb22e4081a1e7f3556	https://cdn.modrinth.com/data/fJFETWDN/versions/5AZDyUSn/lootjs-neoforge-1.21.1-3.7.0.jar
 mods/mcw-bridges-3.1.2-mc1.21.1neoforge.jar	661387	71ece28129789a2123cf07e79938f488d8675bb2	https://cdn.modrinth.com/data/GURcjz8O/versions/aQ7rY7ng/mcw-bridges-3.1.2-mc1.21.1neoforge.jar
 mods/mcw-doors-1.1.5-mc1.21.1neoforge.jar	1190404	c127904f23db1a641dd9e065ec51c5c177cb4cd7	https://cdn.modrinth.com/data/kNxa8z3e/versions/u7BRX44F/mcw-doors-1.1.5-mc1.21.1neoforge.jar
-mods/mcw-furniture-3.4.1-mc1.21.1neoforge.jar	2080436	3dccc819f14bcc60b3683edd82ca8c5e64964229	https://cdn.modrinth.com/data/dtWC90iB/versions/Z5V3Ps7S/mcw-furniture-3.4.1-mc1.21.1neoforge.jar
 mods/mcw-lights-1.1.5-mc1.21.1neoforge.jar	525744	13c1107caf26b2c60d8626b3658b26cc7f634b38	https://cdn.modrinth.com/data/w4an97C2/versions/5U2kQZIL/mcw-lights-1.1.5-mc1.21.1neoforge.jar
-mods/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar	673871	b5580c3fc521ed8bf4db3e407bd590efc317f74d	https://cdn.modrinth.com/data/GmwLse2I/versions/jVdb0r4W/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar
 mods/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar	777742	4bb7e1d28eef19f87438881b0f582a15297b95ae	https://cdn.modrinth.com/data/VRLhWB91/versions/tlymsxUG/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar
 mods/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar	529082	1ee43d693c821efc955a74e551f94372af90a140	https://cdn.modrinth.com/data/iP3wH1ha/versions/4t8L0dGP/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar
 mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar	1261268	eb1d3c118acb450cc2fe14c2ce7ce247a1bca60c	https://cdn.modrinth.com/data/C7I0BCni/versions/rQUE4LCz/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar
@@ -270,7 +266,6 @@ mods/mechanical_cow-1.21.1-1.2.2-6.0.10.jar	187279	c382a07fece23912cb1f6d864fcb8
 mods/mechanicals-1.21.1-1.1.6.jar	2022181	65818a9a904983c39acfd7b2da3fe784bd35e83b	https://cdn.modrinth.com/data/ProvjTA7/versions/GBSlpwLT/mechanicals-1.21.1-1.1.6.jar
 mods/melody_neoforge_1.0.10_MC_1.21.jar	36096	e83052a92c4ca0016bcfe7f0207273983dc84698	https://cdn.modrinth.com/data/CVT4pFB2/versions/efcdRVZP/melody_neoforge_1.0.10_MC_1.21.jar
 mods/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar	347841	1253984011719f6b2f34836b68c0fd0bfbba96dd	https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar
-mods/mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar	852635	4e830d13e6d605629e63a01f8ae1d8880796cba1	https://cdn.modrinth.com/data/BOHUKqOz/versions/w3KJAJXs/mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar
 mods/mobcontrol-1.21.1-2.0.1-beta-2.jar	228366	052620d8f4f21f7eabe362e2ab43c825c03631a6	https://cdn.modrinth.com/data/4gTwBSot/versions/sxs2HUNK/mobcontrol-1.21.1-2.0.1-beta-2.jar
 mods/modernfix-neoforge-5.28.0+mc1.21.1.jar	643128	394ceee6751bb4139972337828d6b2fb61272a85	https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar
 mods/modpack-update-checker-1.21.1-neoforge-0.15.6.jar	431318	2d8b8a823a247abe6a4a41543f70d0ab39e3ab6c	https://cdn.modrinth.com/data/rR4tY6Cw/versions/At2mSWPm/modpack-update-checker-1.21.1-neoforge-0.15.6.jar
