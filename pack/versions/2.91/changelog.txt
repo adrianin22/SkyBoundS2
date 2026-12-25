@@ -1,0 +1,3 @@
+Fixes:
+- Fixed a random crash on the loading screen.
+- Fixed a crash when leaving the server or changing dimension.
