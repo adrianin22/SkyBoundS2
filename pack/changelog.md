@@ -1,3 +1,14 @@
+# Skybound SMP Season 2, v2.93
+
+Added:
+- Recipes for the Extra Copycats blocks that had none: copycat collapsible, collapsible grid and cabinet door, made from zinc in a stonecutter.
+Fixes:
+- Fixed a crash when looking at a lectern or a dashboard holding a Linked Controller.
+- Fixed goggles and other Create items showing up misplaced or partly invisible.
+Changes:
+- Most performance mods are now combined into a single Skybound mod, so there are fewer files to load and update.
+
+
 # Skybound SMP Season 2, v2.92
 
 Improvements:
