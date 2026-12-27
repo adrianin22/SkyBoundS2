@@ -1,3 +1,39 @@
+# Skybound SMP Season 2, v2.94
+
+Added:
+- New "Turn off ImmediatelyFast" checkbox in the launch window, off by default. It applies to that same launch.
+Fixes:
+- Fixed updater downloads that could hang forever. A stalled download is now cut and retried on its own.
+Changes:
+- PCs with 16 GB of RAM now give the game a bit more memory.
+- Wires take less work to draw.
+
+
+# Skybound SMP Season 2, v2.93
+
+Added:
+- Recipes for the Extra Copycats blocks that had none: copycat collapsible, collapsible grid and cabinet door, made from zinc in a stonecutter.
+Fixes:
+- Fixed a crash when looking at a lectern or a dashboard holding a Linked Controller.
+- Fixed goggles and other Create items showing up misplaced or partly invisible.
+Changes:
+- Most performance mods are now combined into a single Skybound mod, so there are fewer files to load and update.
+
+
+# Skybound SMP Season 2, v2.92
+
+Improvements:
+- Shorter worst stutters while flying or moving fast, by loading the map in the background.
+- Lighter texture loading for custom furniture.
+
+
+# Skybound SMP Season 2, v2.91
+
+Fixes:
+- Fixed a random crash on the loading screen.
+- Fixed a crash when leaving the server or changing dimension.
+
+
 # Skybound SMP Season 2, v2.90
 
 Added:
@@ -283,30 +319,6 @@ Removed:
 Better performance:
 - Smoother FPS: the garbage collector settings were retuned, far fewer full freezes while flying or near big factories.
 - Memory is now set automatically from your PC's RAM, unless you changed it yourself.
-
-
-# Skybound SMP Season 2, v2.73
-
-Added:
-- Wide & Narrow Gauge Bogeys (new train bogey sizes for Create trains).
-- Bank Services: player transfers (1% fee), transaction history, team account, weekly orders and loans.
-- Star Archive astrolabe: 300 achievements across 6 constellations that pay spurs.
-- Pet Corral: penned pets give area buffs. Crafted in the mechanical crafter with andesite alloy, logs and hay.
-- Global contracts now have a per team daily cap, so every team gets a share.
-
-Removed:
-- 5 unused libraries (CodeChickenLib, SmartBrainLib, AzureLib, Cristel Lib, MaFgLib).
-
-Better performance:
-- Much faster game start, roughly half the loading time before the title screen.
-- Lower RAM use while loading resources (client).
-- The updater now sets tuned garbage collector flags, unless you already picked a different GC.
-
-Changes:
-- Create Big Cannons: Going Ballistic updated to 0.3.3, more realistic ballistics.
-- Pets reworked: Bee castes, riding and Mega Plush; Mothling, Cogling and Wispkin rebalanced.
-- Immersive Furniture updated to 0.5.0.
-- Title screen cleaned up.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
