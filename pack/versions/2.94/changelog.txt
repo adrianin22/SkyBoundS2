@@ -1,0 +1,7 @@
+Added:
+- New "Turn off ImmediatelyFast" checkbox in the launch window, off by default. It applies to that same launch.
+Fixes:
+- Fixed updater downloads that could hang forever. A stalled download is now cut and retried on its own.
+Changes:
+- PCs with 16 GB of RAM now give the game a bit more memory.
+- Wires take less work to draw.
