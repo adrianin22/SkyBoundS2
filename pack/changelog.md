@@ -1,3 +1,14 @@
+# Skybound SMP Season 2, v2.94
+
+Added:
+- New "Turn off ImmediatelyFast" checkbox in the launch window, off by default. It applies to that same launch.
+Fixes:
+- Fixed updater downloads that could hang forever. A stalled download is now cut and retried on its own.
+Changes:
+- PCs with 16 GB of RAM now give the game a bit more memory.
+- Wires take less work to draw.
+
+
 # Skybound SMP Season 2, v2.93
 
 Added:
@@ -298,16 +309,6 @@ Fixes:
 Changes:
 - New "Unlock sound: ON/OFF" button in the Star Archive, next to "Pinned HUD".
 - Weighted Copycats are cheaper: the first tier takes 4 iron ingots and a copycat panel (gives 4), each next tier takes 2 of the previous one plus one material.
-
-
-# Skybound SMP Season 2, v2.74
-
-Removed:
-- Distant Horizons is no longer part of the pack (the server stopped sending LODs); if you still have it, deleting it from your mods folder gives a lot of FPS and RAM back.
-
-Better performance:
-- Smoother FPS: the garbage collector settings were retuned, far fewer full freezes while flying or near big factories.
-- Memory is now set automatically from your PC's RAM, unless you changed it yourself.
 
 ---
 Older versions: see changelog_archive.md in the pack repo.
