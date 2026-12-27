@@ -1936,3 +1936,5 @@ mods/soundculling-2.1.0.jar
 mods/stellarcreateoptimization-neoforge-1.21.1-1.1.5.jar
 mods/structure_layout_optimizer-neoforge-1.0.14.jar
 mods/vanillin-neoforge-1.21.1-1.1.3.jar
+mods/skyboundclientpatches-1.52.2.jar
+mods/skyboundperformance-1.0.0-client.jar
